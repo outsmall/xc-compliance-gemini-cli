@@ -28,14 +28,16 @@ Complete the Google sign-in flow opened by Antigravity. Antigravity App and CLI 
 
 ## Install
 
-After this plugin has been published to the Antigravity partner marketplace, install it with:
+The public GitHub source is available now. Google documents GitHub repository URL installs for Antigravity CLI:
+
+```powershell
+& "$env:LOCALAPPDATA\agy\bin\agy.exe" plugin install https://github.com/outsmall/xc-compliance-gemini-cli
+```
+
+The Antigravity Marketplace interest form has been submitted, but a partner Marketplace listing has not been confirmed. Only after Google publishes that listing would this Marketplace command apply:
 
 ```powershell
 & "$env:LOCALAPPDATA\agy\bin\agy.exe" plugin install xc-compliance-eu@antigravity-plugins-partners
 ```
 
-After the plugin files are merged into the public repository, it can also be installed from GitHub:
-
-```powershell
-& "$env:LOCALAPPDATA\agy\bin\agy.exe" plugin install https://github.com/outsmall/xc-compliance-gemini-cli
-```
+Source validation and a configured plugin were tested; a fresh GitHub URL installation on a new machine has not been verified.
