@@ -14,6 +14,8 @@ gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli -
 
 This command installs the public `main` branch, which is the current source distribution.
 
+Gemini CLI installation and MCP connection do not by themselves prove that a Google account can run the model. On 9 December 2026, this extension connected on Gemini CLI 0.71.1, but the tested personal Google OAuth session returned an unsupported-client error before a model or tool call. The separately tested Antigravity CLI route below completed authenticated read-only tool calls. Account access may differ; use the Antigravity route if the same Gemini CLI error appears.
+
 The extension uses the public endpoint below and does not require an API key:
 
 `https://agent.xiaochucompliance.com/agent-tools/gemini/v1/mcp`
