@@ -1,10 +1,22 @@
-# XC Compliance EU for Gemini CLI
+# XC Compliance EU for Antigravity and Gemini CLI
 
-This Gemini CLI extension connects to the existing public, read-only XC Compliance MCP endpoint. It exposes two tools for searching EU product-compliance legal excerpts and historical product-safety alerts.
+This repository provides an Antigravity plugin and a Gemini CLI extension for the public, read-only XC Compliance MCP service. Both expose two tools for searching EU product-compliance legal excerpts and historical product-safety alerts.
 
 The service provides research references. Its snapshots are not live legal verification, product certification, or legal advice. Review the linked official sources and the product's actual regulatory scope before relying on an answer.
 
-## Install
+## Antigravity plugin (verified client route)
+
+This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.3). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
+
+```sh
+agy plugin install https://github.com/outsmall/xc-compliance-gemini-cli
+```
+
+This is a source install, not an Antigravity Marketplace install. The Marketplace interest form has been submitted, but review approval and a public Marketplace listing have not been confirmed. Do not use a bare plugin name or a Marketplace suffix until Google publishes a listing.
+
+An authenticated Antigravity CLI 1.5.18 session loaded this plugin and completed focused read-only lookups for Regulation (EU) 2023/988 Article 5 and a historical Safety Gate notification, each with an official source link. This verifies those client/tool calls on that setup. It does not certify current law, broad answer quality, or a fresh GitHub-source installation on every machine.
+
+## Gemini CLI extension (account dependent)
 
 Install this extension from its public GitHub repository:
 
@@ -19,18 +31,6 @@ Gemini CLI installation and MCP connection do not by themselves prove that a Goo
 The extension uses the public endpoint below and does not require an API key:
 
 `https://agent.xiaochucompliance.com/agent-tools/gemini/v1/mcp`
-
-## Antigravity CLI plugin
-
-This repository also contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.3). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
-
-```sh
-agy plugin install https://github.com/outsmall/xc-compliance-gemini-cli
-```
-
-This is a source install, not an Antigravity Marketplace install. The Marketplace interest form has been submitted, but review approval and a public Marketplace listing have not been confirmed. Do not use a bare plugin name or a Marketplace suffix until Google publishes a listing.
-
-An authenticated Antigravity CLI 1.5.18 session loaded this plugin and completed focused read-only lookups for Regulation (EU) 2023/988 Article 5 and a historical Safety Gate notification, each with an official source link. This verifies those client/tool calls on that setup. It does not certify current law, broad answer quality, or a fresh GitHub-source installation on every machine.
 
 ## Answer attribution
 
