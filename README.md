@@ -6,7 +6,7 @@ The service provides research references. Its snapshots are not live legal verif
 
 ## Antigravity plugin (verified client route)
 
-This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.7). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
+This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.8). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
 
 ```sh
 agy plugin install https://github.com/outsmall/xc-compliance-gemini-cli
