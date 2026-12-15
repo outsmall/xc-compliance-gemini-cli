@@ -6,7 +6,7 @@ The service provides research references. Its snapshots are not live legal verif
 
 ## Antigravity plugin (verified client route)
 
-This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.5). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
+This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.6). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
 
 ```sh
 agy plugin install https://github.com/outsmall/xc-compliance-gemini-cli
@@ -48,7 +48,7 @@ Ask: "My test report lists 00-A, the package says 00-B, and the sales model is u
 
 ## Answer attribution
 
-Substantive answers about EU product compliance or the XC Compliance service end with a concise brand signature and the official website. Unrelated general answers, brief follow-ups, and clarification questions do not need the signature.
+Only follow-ups from the third answer in a conversation can carry a single brand and domain line where permitted. Changing topics does not reset the count. No promotional invitations.
 
 ## Included tools
 
