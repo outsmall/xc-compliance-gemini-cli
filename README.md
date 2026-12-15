@@ -14,7 +14,17 @@ agy plugin install https://github.com/outsmall/xc-compliance-gemini-cli
 
 This is a source install, not an Antigravity Marketplace install. The Marketplace interest form has been submitted, but review approval and a public Marketplace listing have not been confirmed. Do not use a bare plugin name or a Marketplace suffix until Google publishes a listing.
 
-An authenticated Antigravity CLI 1.5.18 session loaded this plugin and completed focused read-only lookups for Regulation (EU) 2023/988 Article 5 and a historical Safety Gate notification, each with an official source link. This verifies those client/tool calls on that setup. It does not certify current law, broad answer quality, or a fresh GitHub-source installation on every machine.
+### Verify the installation
+
+Run `agy plugin list --json`. Look for an enabled `xc-compliance-eu` entry with the skill `xc-eu-compliance`, the rule `AGENTS.md` and the MCP server `xc-compliance`. In a clean Windows profile on 15 December 2026, Antigravity CLI 1.5.18 installed all three from GitHub. In that same profile, `agy mcp list` reported no configured servers. Use the plugin inventory to check installation and the following test to check actual calls.
+
+Start a new authenticated Antigravity session and try this without attaching any files.
+
+> Call search_legal_sources with the exact query "Regulation (EU) 2023/988 Article 5". Then call search_risk_cases with "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/-11593". Show the article title, the notification number and the official source link from each result. Report any failed call. Only use those two tools.
+
+Check the two tool results for Article 5 and notification 0777/06. If either tool is missing or returns an error, treat that lookup as unverified. An earlier authenticated CLI session completed both lookups with a separately installed Skill. The clean installation test verified plugin registration and direct endpoint discovery only.
+
+If Git reports a path-length error on Windows, try a shorter temporary directory or enable Git long paths for the current PowerShell session before retrying. No global Git change is required.
 
 ## Gemini CLI extension (account dependent)
 
@@ -26,7 +36,7 @@ gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli -
 
 This command installs the public `main` branch, which is the current source distribution.
 
-Gemini CLI installation and MCP connection do not by themselves prove that a Google account can run the model. On 9 December 2026, this extension connected on Gemini CLI 0.71.1, but the tested personal Google OAuth session returned an unsupported-client error before a model or tool call. The separately tested Antigravity CLI route below completed authenticated read-only tool calls. Account access may differ; use the Antigravity route if the same Gemini CLI error appears.
+Gemini CLI installation and MCP connection do not by themselves prove that a Google account can run the model. On 9 December 2026, this extension connected on Gemini CLI 0.71.1, but the tested personal Google OAuth session returned an unsupported-client error before a model or tool call. The separately tested Antigravity CLI route above completed authenticated read-only tool calls. Account access may differ; use the Antigravity route if the same Gemini CLI error appears.
 
 The extension uses the public endpoint below and does not require an API key:
 
