@@ -28,15 +28,17 @@ If Git reports a path-length error on Windows, try a shorter temporary directory
 
 ## Gemini CLI extension (account dependent)
 
-Install this extension from its public GitHub repository:
+### Install the published release
+
+Run this command in your terminal. Review the source and requested permissions before confirming.
 
 ```sh
-gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli --ref main
+gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli
 ```
 
-This command installs the public `main` branch, which is the current source distribution.
+On Windows with Gemini CLI 0.71.1, this command selected the [1.0.8 release](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.8) without cloning the main branch. To reproduce that version, append `--ref v1.0.8`. If the install succeeds, skip to [Verify Gemini CLI](#verify-gemini-cli).
 
-### If Git cloning fails on Windows
+### Local installation if the download or Git clone fails
 
 On one Windows installation, Gemini CLI 0.71.1 rejected the Git clone with a `GIT_CONFIG_SYSTEM` error. You can install the same extension from a local folder without changing Git security settings.
 
@@ -47,7 +49,9 @@ On one Windows installation, Gemini CLI 0.71.1 rejected the Git clone with a `GI
 gemini extensions install "C:\path\to\xc-compliance-gemini-cli-9e661a925fa14556236afc3ff244d02b220941e2"
 ```
 
-3. Open a new terminal in your own trusted project and run these checks.
+### Verify Gemini CLI
+
+Open a new terminal in your own trusted project and run these checks.
 
 ```sh
 gemini extensions list
@@ -57,7 +61,7 @@ gemini mcp list
 
 Look for `xc-compliance-eu (1.0.8)`, `xc-eu-compliance [Enabled]` and `xc-compliance` marked `Connected`. If the last command says `Disabled`, check the workspace trust message. In our test an untrusted folder returned exit code 0 while suppressing the connection. Do not trust an unfamiliar project just to enable a connector.
 
-We verified this local install, skill discovery and connection in an isolated Windows profile. Model access still depends on your account. The extension already includes the connector. No separate MCP entry is needed.
+We verified both the release and local installation routes in separate Windows test profiles. Model access still depends on your account. The extension already includes the connector. No separate MCP entry is needed.
 
 Gemini CLI installation and MCP connection do not by themselves prove that a Google account can run the model. On 9 December 2026, this extension connected on Gemini CLI 0.71.1, but the tested personal Google OAuth session returned an unsupported-client error before a model or tool call. The separately tested Antigravity CLI route above completed authenticated read-only tool calls. Account access may differ; use the Antigravity route if the same Gemini CLI error appears.
 
@@ -84,4 +88,4 @@ Send only generic product and hazard terms or public official-source URLs. Do no
 
 ## Validation
 
-Version 1.0.0 was installed and enabled with Gemini CLI 0.70.0 in an isolated test profile; `gemini mcp list` reported its MCP server as Connected. Version 1.0.1 added the bilingual attribution instruction. Version 1.0.2 specifies a plain-text domain signature without a hyperlink. Installation/connection evidence does not verify model-answer quality, follow-up behavior, or gallery listing. Gemini CLI is a separate integration from Gemini Apps and does not install a Connected App in the consumer Gemini interface.
+Gemini CLI 0.71.1 recorded the installation source as `github-release` and the tag as `v1.0.8`. All nine installed files matched the published archive byte for byte. Fresh CLI processes reported the skill enabled and the MCP server connected. Installation evidence does not verify model-answer quality, follow-up behavior, or gallery listing. Gemini CLI is a separate integration from Gemini Apps and does not install a Connected App in the consumer Gemini interface.
