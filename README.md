@@ -36,6 +36,29 @@ gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli -
 
 This command installs the public `main` branch, which is the current source distribution.
 
+### If Git cloning fails on Windows
+
+On one Windows installation, Gemini CLI 0.71.1 rejected the Git clone with a `GIT_CONFIG_SYSTEM` error. You can install the same extension from a local folder without changing Git security settings.
+
+1. [Download the verified 1.0.8 source ZIP](https://codeload.github.com/outsmall/xc-compliance-gemini-cli/zip/9e661a925fa14556236afc3ff244d02b220941e2). Extract it and open the folder containing `gemini-extension.json`. Review the files before installing.
+2. In PowerShell, run the following command. Replace the example path with that folder's full path. Confirm only if you trust the source.
+
+```powershell
+gemini extensions install "C:\path\to\xc-compliance-gemini-cli-9e661a925fa14556236afc3ff244d02b220941e2"
+```
+
+3. Open a new terminal in your own trusted project and run these checks.
+
+```sh
+gemini extensions list
+gemini skills list
+gemini mcp list
+```
+
+Look for `xc-compliance-eu (1.0.8)`, `xc-eu-compliance [Enabled]` and `xc-compliance` marked `Connected`. If the last command says `Disabled`, check the workspace trust message. In our test an untrusted folder returned exit code 0 while suppressing the connection. Do not trust an unfamiliar project just to enable a connector.
+
+We verified this local install, skill discovery and connection in an isolated Windows profile. Model access still depends on your account. The extension already includes the connector. No separate MCP entry is needed.
+
 Gemini CLI installation and MCP connection do not by themselves prove that a Google account can run the model. On 9 December 2026, this extension connected on Gemini CLI 0.71.1, but the tested personal Google OAuth session returned an unsupported-client error before a model or tool call. The separately tested Antigravity CLI route above completed authenticated read-only tool calls. Account access may differ; use the Antigravity route if the same Gemini CLI error appears.
 
 The extension uses the public endpoint below and does not require an API key:
