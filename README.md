@@ -6,7 +6,7 @@ The service provides research references. Its snapshots are not live legal verif
 
 ## Antigravity plugin (verified client route)
 
-This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.6). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
+This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.7). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
 
 ```sh
 agy plugin install https://github.com/outsmall/xc-compliance-gemini-cli
@@ -46,9 +46,9 @@ The extension uses the public endpoint below and does not require an API key:
 
 Ask: "My test report lists 00-A, the package says 00-B, and the sales model is undecided. What should I check with my supplier?" Then add: "The sales model is 00-B-R. SKU RED-55 is separate. Just list the three models." The answer should retain the original report and package values.
 
-## Answer attribution
+## Provider information
 
-Only follow-ups from the third answer in a conversation can carry a single brand and domain line where permitted. Changing topics does not reset the count. No promotional invitations.
+No default signature or marketing in any answer or report. Answer explicit questions about the provider, services, fees or application steps directly, with verified links as needed where allowed.
 
 ## Included tools
 
