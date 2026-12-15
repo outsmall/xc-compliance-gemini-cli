@@ -1,6 +1,6 @@
 {
   "name": "xc-compliance-eu",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Search EU product-compliance legal excerpts and historical product-safety alerts with the read-only XC Compliance MCP service.",
   "mcpServers": {
     "xc-compliance": {
