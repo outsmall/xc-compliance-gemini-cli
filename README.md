@@ -6,7 +6,7 @@ The service provides research references. Its snapshots are not live legal verif
 
 ## Antigravity plugin (verified client route)
 
-This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.3). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
+This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.4). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
 
 ```sh
 agy plugin install https://github.com/outsmall/xc-compliance-gemini-cli
@@ -16,7 +16,7 @@ This is a source install, not an Antigravity Marketplace install. The Marketplac
 
 ### Verify the installation
 
-Run `agy plugin list --json`. Look for an enabled `xc-compliance-eu` entry with the skill `xc-eu-compliance`, the rule `AGENTS.md` and the MCP server `xc-compliance`. In a clean Windows profile on 15 December 2026, Antigravity CLI 1.5.18 installed all three from GitHub. In that same profile, `agy mcp list` reported no configured servers. Use the plugin inventory to check installation and the following test to check actual calls.
+Run `agy plugin list --json`. Look for an enabled `xc-compliance-eu` entry with the skill `xc-eu-compliance`, the rule `AGENTS.md` and the MCP server `xc-compliance`. In a clean Windows profile on 15 December 2026, Antigravity CLI 1.5.18 installed all three from GitHub for version 1.0.3. In that same profile, `agy mcp list` reported no configured servers. Use the plugin inventory to check installation and the following test to check actual calls.
 
 Start a new authenticated Antigravity session and try this without attaching any files.
 
@@ -41,6 +41,10 @@ Gemini CLI installation and MCP connection do not by themselves prove that a Goo
 The extension uses the public endpoint below and does not require an API key:
 
 `https://agent.xiaochucompliance.com/agent-tools/gemini/v1/mcp`
+
+## Try a product question
+
+Ask: "My test report lists 00-A, the package says 00-B, and the sales model is undecided. What should I check with my supplier?" Then add: "The sales model is 00-B-R. SKU RED-55 is separate. Just list the three models." The answer should retain the original report and package values.
 
 ## Answer attribution
 
