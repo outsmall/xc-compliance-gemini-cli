@@ -20,6 +20,20 @@ Use public product descriptions only. Keep personal details, private files and c
 
 **中文**：支持远程 MCP 的客户端可直接连接上表地址，无需安装本仓库插件。准备欧盟上架资料、初查缺项用第一个地址。查 GPSR 条文、欧盟责任人义务或同类产品召回记录用第二个地址。请只提供公开产品信息。
 
+## Batch GPSR listing audit, barcode checks and next steps
+
+- **CSV or spreadsheet with many SKUs?** For an offline EU product listing audit, use [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) separately. Map columns locally to anonymous references and field-presence flags. Call `review_listing_fields` with 1–100 rows at a time. Keep the original row map locally and report missing fields separately from unresolved questions. [Sample report](https://github.com/outsmall/gpsr-mcp/blob/v0.3.2/examples/report.json)
+- **Checking a barcode against a recall?** Use the official alert URL when available. Otherwise search by product and hazard, then compare the full GTIN as text, including leading zeros, against the source. A bare number can be mistaken for a record ID. If the source lacks a matching code, report the match as unverified. Never infer safety from a failed lookup.
+- **Only when the seller asks about costs or applying**, use `get_annual_budget` or `get_service_info` on the public intake server above. Confirm scope before quoting. An estimate or checklist does not appoint a representative.
+
+Try a synthetic example with Node.js 22+ (the first run can download dependencies):
+
+~~~sh
+npx -y gpsr-mcp@0.3.2 --demo
+~~~
+
+**批量检查**：在本地把商品表格转换成匿名行号和字段有无标记，每批最多 100 行。查召回时，先按产品和风险检索，再逐位核对通报原文中的条码。查不到不能判定产品安全。仅当客户主动问费用或办理时，再查询服务范围或预算。
+
 ## Antigravity plugin (verified client route)
 
 This repository contains the Antigravity CLI plugin `xc-compliance-eu` (manifest version 1.0.8). It bundles the `xc-eu-compliance` Skill and the same two read-only MCP search tools. [Google's installation guide](https://antigravity.google/docs/cli/plugins/) supports installing a plugin directly from GitHub:
