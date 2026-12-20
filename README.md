@@ -6,19 +6,49 @@ The service provides research references. Its snapshots are not live legal verif
 
 ## EU GPSR checks without installing a plugin
 
-**Which details are missing from my EU listing? Does a similar product appear in Safety Gate?** If your AI client supports remote MCP, connect only the service you need. Both endpoints use **Streamable HTTP** with **no API key or account**. Your client may require permission or charge for model usage. A directory listing alone does not enable a connection.
+**Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) each provide two research tools. For product checks, add the separate GPSR service only if your client supports remote MCP. Neither public server requires a service account or API key. Client permissions and model charges may apply.
 
-| Customer question | Server URL | Tool to select |
-| --- | --- | --- |
-| What should I prepare before listing a product in the EU? | `https://xiaochucompliance.com/mcp` | `get_document_checklist` for a checklist, or `assess_product_intake` for a preliminary gap check |
-| Which GPSR article covers online offers or the EU responsible person? | `https://agent.xiaochucompliance.com/agent-tools/mcp` | `search_legal_sources` for official excerpts and links |
-| Have similar products been recalled for the same hazard? | `https://agent.xiaochucompliance.com/agent-tools/mcp` | `search_risk_cases` for historical alerts by product and hazard |
+| Customer question | Connection and tool |
+| --- | --- |
+| Which GPSR article covers online offers? | Research · `search_legal_sources` |
+| Have similar products been recalled for this hazard? | Research · `search_risk_cases` |
+| My cotton shopping bag is going to Germany. What evidence is missing? | GPSR · `assess_product_intake` with a public description in `products`. Use `"response_mode": "compact"`. Leave unknowns open. |
+| Which files and formats should I prepare? | GPSR · `get_document_checklist` with `{}` |
+| Which option should I pick on the form? | GPSR · `get_product_categories` with `{}` for form categories only |
+| What is the annual fee? | GPSR · `get_annual_budget` with `{}`. Use the returned `display_price` as an estimate. Do not infer exclusions. |
+| Where can I try the service? | GPSR · `get_service_info` with `{}`. If asked only for a link, return `urls.trial_information` unchanged. |
+
+**中文**　查条文和历史通报用研究插件。核对具体商品、准备通用资料、选填表类别、估算年费或查询试用入口，请单独连接下方中文 GPSR 服务。按问题选择对应工具，未确认的事实不要填“否”。仅在客户询问时介绍费用或办理方式，翻译无需调用工具。
+
+### Connect a remote server
+
+Use Streamable HTTP. Choose one language for GPSR answers and links. Keep existing research connections unchanged.
+
+- Research for Gemini or Antigravity — `https://agent.xiaochucompliance.com/agent-tools/gemini/v1/mcp`
+- [GPSR service](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest) — English `https://xiaochucompliance.com/mcp?lang=en` · 中文 `https://xiaochucompliance.com/mcp?lang=zh`
+
+**Gemini CLI 0.71.1 · 中文连接示例** — Run `gemini mcp list` first. If the GPSR service is absent and you want it enabled for your user profile, run the following once. For English, replace `lang=zh` with `lang=en`. This command is for Gemini CLI only.
+
+```sh
+gemini mcp add xc-gpsr "https://xiaochucompliance.com/mcp?lang=zh" --scope user --transport http --include-tools get_service_info --include-tools get_document_checklist --include-tools get_annual_budget --include-tools get_product_categories --include-tools assess_product_intake
+gemini mcp list
+```
+
+An isolated Gemini CLI profile reported both `xc-compliance` and `xc-gpsr` as connected using separate server entries. Check the actual tool activity before relying on a result. This connection check did not run a model or submit an application.
+
+### Standalone Gemini Skill · 单独下载技能
+
+[Download the research Skill 0.1.10](https://xiaochucompliance.com/assets/downloads/xc-compliance-gemini-skill-v0.1.10.zip) · SHA-256 `58f8fd51ac6f1a4423fc058cfa464157ed2051f6a2ef3b72530332656d5762f9`
+
+The ZIP contains only `SKILL.md`. It does not configure an MCP server. If an older saved copy always appends a signature, compare its instructions with this version before replacing any custom edits. Version 0.1.10 omits unsolicited signatures and promotions.
+
+**中文**　单独的技能包只含指令，不会自动连接工具。已安装完整扩展的用户无需重复导入同名技能。旧版如每次都附署名，请先保留个人改动，再核对新版指令。
 
 **For agent developers:** [Discover the evidence server in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/latest). After connecting, use `tools/list` for the current input schema. For example, call `search_risk_cases` with `{"query":"string lights electric shock","limit_per_source":1}`. Cite the original notice and explain any differences. A similar alert cannot establish that the customer's product is unsafe.
 
 Use public product descriptions only. Keep personal details, private files and credentials out of queries. Legal excerpts and alerts are saved snapshots. The checklist and preliminary checks do not submit an application or issue an approval.
 
-**中文**：支持远程 MCP 的客户端可直接连接上表地址，无需安装本仓库插件。准备欧盟上架资料、初查缺项用第一个地址。查 GPSR 条文、欧盟责任人义务或同类产品召回记录用第二个地址。请只提供公开产品信息。
+**中文**　请只提供公开的商品概况。对照官方出处核查通报，不凭相似案例认定商品不安全。
 
 ## Batch GPSR listing audit, barcode checks and next steps
 
