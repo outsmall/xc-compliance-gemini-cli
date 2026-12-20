@@ -10,6 +10,16 @@ The service provides research references. Its snapshots are not live legal verif
 
 **无需安装** · [商品初筛](https://xiaochucompliance.com/agent-check?lang=zh) · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
 
+**Checking a batch of EU listings?** [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) flags missing fields and questions to review locally, up to 100 listings per batch. [See a separate two-row report](https://github.com/outsmall/gpsr-mcp/blob/v0.3.4/examples/report.json) · [Use the CSV template](https://github.com/outsmall/gpsr-mcp/blob/v0.3.4/README.md#check-a-csv-locally)
+
+**批量上架前，哪些商品还缺资料？** 用 [gpsr-mcp](https://www.npmjs.com/package/gpsr-mcp) 在本地检查，每批最多 100 条，商品表无需上传。先用虚构的陶瓷杯试查，再按模板整理自己的数据。
+
+Run the sample mug check with Node.js 22+ and npm. The first run downloads the package if needed.
+
+~~~sh
+npx -y gpsr-mcp@0.3.4 --demo
+~~~
+
 **Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) each provide two research tools. For product checks, add the separate GPSR service only if your client supports remote MCP. Neither public server requires a service account or API key. Client permissions and model charges may apply.
 
 | Customer question | Connection and tool |
@@ -74,12 +84,6 @@ Use public product descriptions only. Keep personal details, private files and c
 - **CSV or spreadsheet with many SKUs?** For an offline EU product listing audit, use [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) separately. Map columns locally to anonymous references and field-presence flags. Call `review_listing_fields` with 1–100 rows at a time. Keep the original row map locally and report missing fields separately from unresolved questions. [English SKU evidence-gap report](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md)
 - **Checking a barcode against a recall?** Use the official alert URL when available. Otherwise search by product and hazard, then compare the full GTIN as text, including leading zeros, against the source. A bare number can be mistaken for a record ID. If the source lacks a matching code, report the match as unverified. Never infer safety from a failed lookup.
 - **Only when the seller asks about costs or applying**, use `get_annual_budget` or `get_service_info` on the public intake server above. Confirm scope before quoting. An estimate or checklist does not appoint a representative.
-
-Try a synthetic example with Node.js 22+ (the first run can download dependencies):
-
-~~~sh
-npx -y gpsr-mcp@0.3.4 --demo
-~~~
 
 **批量检查**：在本地把商品表格转换成匿名行号和字段有无标记，每批最多 100 行。查召回时，先按产品和风险检索，再逐位核对通报原文中的条码。查不到不能判定产品安全。仅当客户主动问费用或办理时，再查询服务范围或预算。
 
