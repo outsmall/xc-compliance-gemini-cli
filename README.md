@@ -38,7 +38,11 @@ gemini mcp add xc-gpsr "https://xiaochucompliance.com/mcp?lang=zh" --scope user 
 gemini mcp list
 ```
 
-An isolated Gemini CLI profile reported both `xc-compliance` and `xc-gpsr` as connected using separate server entries. Check the actual tool activity before relying on a result. This connection check did not run a model or submit an application.
+**Already using extension 1.0.8?** Keep `xc-compliance (from xc-compliance-eu)`. That is the research connection. Add only `xc-gpsr` if it is missing. If that name already points to a different service, do not overwrite it. In our isolated Gemini CLI 0.71.1 check, both entries showed `Connected` after one addition.
+
+**已安装 1.0.8 扩展？** 列表里的 `xc-compliance (from xc-compliance-eu)` 就是法规和通报检索，无需重复添加。只在缺少 `xc-gpsr` 时运行上面的添加命令。同名连接已用于其他服务时，请勿覆盖。
+
+Try “Which documents do I need for EU representation?” or “申请欧代要准备哪些资料？” Check the tool history for a successful `get_document_checklist` call. A connection alone does not confirm a lookup. 连接成功后，还要在工具记录中确认查询成功。
 
 **Antigravity CLI 1.5.31 · 可选连接** — Run `agy mcp list` first. Skip setup if the GPSR URL is already configured. If the name `xc-gpsr` is in use, do not overwrite it. To add the Chinese service to your user profile, run the following commands. For English, change `lang=zh` to `lang=en`.
 
