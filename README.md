@@ -6,6 +6,10 @@ The service provides research references. Its snapshots are not live legal verif
 
 ## EU GPSR checks without installing a plugin
 
+**No installation needed** · [Check a product](https://xiaochucompliance.com/agent-check?lang=en) · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en)
+
+**无需安装** · [商品初筛](https://xiaochucompliance.com/agent-check?lang=zh) · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
+
 **Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) each provide two research tools. For product checks, add the separate GPSR service only if your client supports remote MCP. Neither public server requires a service account or API key. Client permissions and model charges may apply.
 
 | Customer question | Connection and tool |
