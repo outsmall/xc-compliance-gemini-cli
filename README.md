@@ -118,9 +118,7 @@ Ask: "My test report lists 00-A, the package says 00-B, and the sales model is u
 
 > I sell a lighting chain in Germany. The listing says outdoor use, the packaging says indoor use, and the report covers LC-01A while the product sold is LC-01B. Find GPSR Article 19 and Safety Gate notification 0567/12. Give me the official links and a short list of evidence to ask my supplier for.
 
-Check for both official sources, a separate indoor/outdoor mismatch and model-coverage question, and specific next steps for the supplier. The SKU and models are fictional. [Open the worked English SKU report](
-https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md
-).
+Check for both official sources, a separate indoor/outdoor mismatch and model-coverage question, and specific next steps for the supplier. The SKU and models are fictional. Compare the response with the report linked in the batch audit section above.
 
 ## Provider information
 
