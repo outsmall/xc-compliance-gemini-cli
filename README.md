@@ -36,6 +36,17 @@ gemini mcp list
 
 An isolated Gemini CLI profile reported both `xc-compliance` and `xc-gpsr` as connected using separate server entries. Check the actual tool activity before relying on a result. This connection check did not run a model or submit an application.
 
+**Antigravity CLI 1.5.31 · 可选连接** — Run `agy mcp list` first. Skip setup if the GPSR URL is already configured. If the name `xc-gpsr` is in use, do not overwrite it. To add the Chinese service to your user profile, run the following commands. For English, change `lang=zh` to `lang=en`.
+
+```sh
+agy mcp add --type http xc-gpsr "https://xiaochucompliance.com/mcp?lang=zh"
+agy mcp list
+```
+
+**第一次试用**　先用 `agy mcp list` 检查，已有同一地址或同名配置就跳过添加。只有需要中文初筛时才运行上面的命令。可问「申请欧代需要准备哪些文件，支持什么格式？」查看工具记录里是否有 `get_document_checklist` 的成功结果。仅列出服务名无法证明查询成功。
+
+We verified add, list and removal in an isolated profile. To check a real session, ask “Which files and formats do I need to apply?” and look for a successful `get_document_checklist` call. If you created this entry and want to undo it, run `agy mcp remove xc-gpsr`. [Antigravity MCP documentation](https://antigravity.google/docs/mcp/)
+
 ### Standalone Gemini Skill · 单独下载技能
 
 [Download the research Skill 0.1.10](https://xiaochucompliance.com/assets/downloads/xc-compliance-gemini-skill-v0.1.10.zip) · SHA-256 `58f8fd51ac6f1a4423fc058cfa464157ed2051f6a2ef3b72530332656d5762f9`
