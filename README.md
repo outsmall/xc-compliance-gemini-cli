@@ -1,12 +1,12 @@
 # XC Compliance EU for Antigravity and Gemini CLI
 
-**Selling a product in the EU?** [Run a free GPSR precheck](https://xiaochucompliance.com/agent-check?lang=en) to see which safety documents or listing details may be missing. Start with a short public product description. No sign-up or file upload required.
+**Selling a product in the EU?** [Try a free GPSR example](https://xiaochucompliance.com/agent-check?lang=en) to see how to spot missing safety documents and listing details. To check your own product on the website, sign in and describe who uses it, how and where. No report upload is needed to start.
 
-**商品出口欧盟，还缺哪些安全资料？** [免费做一次 GPSR 初筛](https://xiaochucompliance.com/agent-check?lang=zh)。用一两句话说明商品和用途，就能查看可能缺少的资料和上架信息。无需注册或上传文件。
+**商品出口欧盟，还缺哪些安全资料？** 先看[免费 GPSR 初筛示例](https://xiaochucompliance.com/agent-check?lang=zh)，了解如何找出商品页和安全资料中的缺项。要在官网分析自己的商品，请登录后说明使用人群、用途和销售国家，无需先上传报告。
 
-**Using your own AI?** [Connect the separate GPSR service](#connect-a-remote-server) for `assess_product_intake`. Share only public product details you agree to send.
+**Using your own AI?** If your client supports remote MCP, [connect the GPSR service](#connect-a-remote-server) and check that `assess_product_intake` appears in the tool list. This service accepts anonymous checks. Share only public product details you agree to send. Your AI provider may charge for model use.
 
-**想让自己的 AI 初筛？** [单独连接 GPSR 服务](#connect-a-remote-server)。请只授权发送公开商品信息。下方的插件和扩展单独安装后仅提供法规与通报检索。
+**想让自己的 AI 初筛？** 如果客户端支持远程 MCP，请[单独连接 GPSR 服务](#connect-a-remote-server)，确认工具列表中有 `assess_product_intake`。该服务支持匿名初筛，请只授权发送公开商品信息。客户端使用模型可能产生费用。单独安装下方插件或扩展仅提供法规与通报检索。
 
 This repository provides an Antigravity plugin and a Gemini CLI extension for the public, read-only XC Compliance MCP service. Both expose two tools for searching EU product-compliance legal excerpts and historical product-safety alerts.
 
