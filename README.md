@@ -1,4 +1,20 @@
-# XC Compliance EU for Antigravity and Gemini CLI
+# Free EU Product Compliance Check
+
+**by Xiaochu Compliance**
+
+**Check before you buy stock or commit to a design.** Describe your product, materials and intended use to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing up, uploading files or installing a plugin.
+
+The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
+
+**免费欧盟产品合规检查 · 霄楚合规**
+
+**选品前先查风险，研发时少走弯路。** 输入商品名称、材质和用途，了解该向供应商索取哪些资料，包装和商品页还缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
+
+官网提供 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 初筛。研究工具可查欧盟法规和历史安全通报。AI 平台可能另行计费。初筛不能替代合规认证。
+
+---
+
+## XC Compliance EU for Antigravity and Gemini CLI
 
 **Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Enter the product name, material and intended use to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
 
