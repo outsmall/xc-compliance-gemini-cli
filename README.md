@@ -1,8 +1,8 @@
 # XC Compliance EU for Antigravity and Gemini CLI
 
-**Selling a product in the EU?** [Try a free GPSR example](https://xiaochucompliance.com/agent-check?lang=en) to see how to spot missing safety documents and listing details. To check your own product on the website, sign in and describe who uses it, how and where. No report upload is needed to start.
+**Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Enter the product name, material and intended use to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
 
-**商品出口欧盟，还缺哪些安全资料？** 先看[免费 GPSR 初筛示例](https://xiaochucompliance.com/agent-check?lang=zh)，了解如何找出商品页和安全资料中的缺项。要在官网分析自己的商品，请登录后说明使用人群、用途和销售国家，无需先上传报告。
+**我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。只填可公开的商品名称、材质和用途，就能看到 GPSR 初筛提示和下一步要核实的问题。无需登录或上传文件。
 
 **Using your own AI?** If your client supports remote MCP, [connect the GPSR service](#connect-a-remote-server) and check that `assess_product_intake` appears in the tool list. This service accepts anonymous checks. Share only public product details you agree to send. Your AI provider may charge for model use.
 
