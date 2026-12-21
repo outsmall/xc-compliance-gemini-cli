@@ -125,7 +125,11 @@ This is a source install, not an Antigravity Marketplace install. The Marketplac
 
 ### Verify the installation
 
-Run `agy plugin list --json`. Look for an enabled `xc-compliance-eu` entry with the skill `xc-eu-compliance`, the rule `AGENTS.md` and the MCP server `xc-compliance`. In a clean Windows profile on 15 December 2026, Antigravity CLI 1.5.18 installed all three from GitHub for version 1.0.3. In that same profile, `agy mcp list` reported no configured servers. Use the plugin inventory to check installation and the following test to check actual calls.
+**Is the plugin installed?** Run `agy plugin list --json`. Look for `xc-compliance-eu` version `1.0.10` with `enabled: true`, the skill `xc-eu-compliance`, the rule `AGENTS.md` and the research server `xc-compliance`.
+
+**Why does `agy mcp list` say “No MCP servers configured”?** In our clean Windows installation with Antigravity CLI 1.5.31, the research server appeared in the plugin inventory only. All nine files matched the GitHub source. After we added the optional precheck separately, `agy mcp list` showed `xc-gpsr` as enabled. The plugin stayed enabled and its files were unchanged. Use the question below to check actual calls.
+
+**中文安装核对**　运行 `agy plugin list --json`，确认 `xc-compliance-eu` 已启用，且包含 `xc-compliance`。即使 `agy mcp list` 显示没有配置服务器，也无需因此重装插件。单独添加商品初筛连接后，在后一个列表中查看 `xc-gpsr`。是否查到结果，请看对话中的工具调用记录。
 
 Start a new authenticated Antigravity session and try this without attaching any files.
 
