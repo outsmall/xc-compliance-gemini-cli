@@ -1,9 +1,9 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "xc-compliance-eu",
-  "displayName": "XC Compliance",
-  "version": "1.0.8",
-  "description": "Research EU product compliance with read-only legal-source and historical safety-alert search. Review product documents, labels and EU operator duties; reference analysis, not certification.",
+  "displayName": "Free EU Product Compliance Check",
+  "version": "1.0.10",
+  "description": "By Xiaochu Compliance. Check EU rules and recalls. Free online precheck without sign-up or file upload. Research EU product compliance with read-only legal-source and historical safety-alert search. Review product documents, labels and EU operator duties; reference analysis, not certification.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Check EU product-compliance duties and show the official sources.",
@@ -20,6 +20,13 @@
     "product-compliance",
     "gpsr",
     "safety-gate",
-    "regulatory-research"
+    "regulatory-research",
+    "GPSR",
+    "CE",
+    "RoHS",
+    "EMC",
+    "LVD",
+    "RED",
+    "Safety Gate"
   ]
 }

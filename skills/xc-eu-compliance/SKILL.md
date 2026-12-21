@@ -1,6 +1,6 @@
 ---
 name: xc-eu-compliance
-description: Help manufacturers, exporters and importers assess EU-bound product materials, report coverage, labels, EU operator duties and relevant official safety alerts. Continue related follow-ups and rechecks. Not for unrelated law, certification, payments or account operations.
+description: Free EU Product Compliance Check by Xiaochu Compliance. EU legal research and historical safety alerts. Help manufacturers, exporters and importers assess EU-bound product materials, report coverage, labels, EU operator duties and relevant official safety alerts. Continue related follow-ups and rechecks. Not for unrelated law, certification, payments or account operations.
 ---
 
 # XC Compliance · 霄楚合规 AI 助手

@@ -1,7 +1,7 @@
 {
   "name": "xc-compliance-eu",
-  "version": "1.0.8",
-  "description": "Search EU product-compliance legal excerpts and historical product-safety alerts with the read-only XC Compliance MCP service.",
+  "version": "1.0.10",
+  "description": "Free EU Product Compliance Check by Xiaochu Compliance. Search EU rules and recalls here. The free online precheck needs no sign-up or file upload. Search EU product-compliance legal excerpts and historical product-safety alerts with the read-only XC Compliance MCP service.",
   "mcpServers": {
     "xc-compliance": {
       "description": "Read-only search for EU product-compliance legal excerpts and historical product-safety alerts.",
