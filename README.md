@@ -183,6 +183,14 @@ Check for both official sources, a separate indoor/outdoor mismatch and model-co
 
 ## Provider information
 
+**Do I pay again for each colour, size or shop?** Xiaochu counts a product family once for the same business across marketplaces. Variations in colour, size, model or barcode within that family do not add a fee. Each variant still needs its own identifier when you apply. The [standard plan](https://xiaochucompliance.com/plans?lang=en) includes three product families. The five-year option averages about US$0.22 per day.
+
+**Can I try it first?** The [free 30-day trial](https://xiaochucompliance.com/plans?lang=en&selected=intro) includes basic analysis with no product family limit, extra family fees, automatic renewal or automatic charges. It excludes CE document issuance. Starting a trial does not appoint an EU representative. An appointment requires a separate review and acceptance.
+
+**同款商品有多个颜色、尺码，开了多家网店，要重复收费吗？** 同一经营主体的同一产品系列跨平台只计一次。系列内的颜色、尺码、型号和条码不同，不另收费。申请时仍需逐个登记商品或变体的唯一编号。[标准套餐](https://xiaochucompliance.com/plans?lang=zh)含三个产品系列，五年方案平均每天约 0.22 美元。
+
+**可以先试用吗？** [免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)，提供基础分析，不限产品系列数，不收增项费，不自动续费或扣款，不含 CE 相关文件出具。开始体验不会自动取得欧代授权，正式委任需另行审核并由双方确认。
+
 No default signature or marketing in any answer or report. Answer explicit questions about the provider, services, fees or application steps directly, with verified links as needed where allowed.
 
 ## Included tools
