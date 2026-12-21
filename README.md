@@ -44,7 +44,7 @@ Run the sample mug check with Node.js 22+ and npm. The first run downloads the p
 npx -y gpsr-mcp@0.3.4 --demo
 ~~~
 
-**Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) each provide two research tools. For product checks, add the separate GPSR service only if your client supports remote MCP. Neither public server requires a service account or API key. Client permissions and model charges may apply.
+**Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) each provide two research tools. For a new remote setup, [use one connection for all seven tools](#one-connection-for-seven-tools). If you already have the research extension, add just the GPSR service for product checks. Neither public server requires a service account or API key. Client permissions and model charges may apply.
 
 | Customer question | Connection and tool |
 | --- | --- |
@@ -58,9 +58,49 @@ npx -y gpsr-mcp@0.3.4 --demo
 | What is the annual fee? | GPSR · `get_annual_budget` with `{}`. Use the returned `display_price` as an estimate. Do not infer exclusions. |
 | Where can I try the service? | GPSR · `get_service_info` with `{}`. If asked only for a link, return `urls.trial_information` unchanged. |
 
-**中文**　查条文和历史通报用研究插件。核对具体商品、准备通用资料、选填表类别、估算年费或查询试用入口，请单独连接下方中文 GPSR 服务。按问题选择对应工具，未确认的事实不要填“否”。仅在客户询问时介绍费用或办理方式，翻译无需调用工具。
+**中文**　查条文和历史通报用研究插件。核对具体商品、准备通用资料、选填表类别、估算年费或查询试用入口，新用户可选[七项工具统一连接](#one-connection-for-seven-tools)，已有研究插件时只需补充中文 GPSR 服务。按问题选择对应工具，未确认的事实不要填“否”。仅在客户询问时介绍费用或办理方式，翻译无需调用工具。
 
-### Connect a remote server
+### One connection for seven tools
+
+**New setup?** Add one remote Streamable HTTP connection to check products, look up EU law and find historical Safety Gate alerts. No Xiaochu plugin or API key is required. Use `https://xiaochucompliance.com/mcp/combined?lang=en` for English. The commands below use Chinese. Change `lang=zh` to `lang=en` for English.
+
+**第一次用？** 用一个地址就能初筛商品、查欧盟法规和历史通报。选择远程 Streamable HTTP 时，中文地址是 `https://xiaochucompliance.com/mcp/combined?lang=zh`。不需要另装霄楚插件或申请密钥。
+
+Run `gemini mcp list` or `agy mcp list` first. If you already have a Xiaochu connection, keep it and use the separate setup below for any missing tools. Do not overwrite a server with the same name. Choose only the command for your client.
+
+先查看已有连接。已有霄楚连接时，请沿用下方独立配置，只补缺少的工具。不要覆盖同名服务，也不要将两套方案叠加。
+
+**Gemini CLI 0.71.1** · This adds a user-level connection. Open a project you trust first. If the folder is untrusted, Gemini CLI may hide even user-level servers. Check the folder before changing any trust setting.
+
+以下命令添加用户级连接。请在自己信任的项目中运行。若列表提示文件夹未受信任，先检查当前目录，勿为连接工具而信任来源不明的项目。
+
+~~~sh
+gemini mcp add xc-combined "https://xiaochucompliance.com/mcp/combined?lang=zh" --scope user --transport http --include-tools get_service_info --include-tools get_document_checklist --include-tools get_annual_budget --include-tools get_product_categories --include-tools assess_product_intake --include-tools search_risk_cases --include-tools search_legal_sources
+gemini mcp list
+~~~
+
+**Antigravity CLI 1.5.31**
+
+~~~sh
+agy mcp add --type http xc-combined "https://xiaochucompliance.com/mcp/combined?lang=zh"
+agy mcp list
+~~~
+
+**Try it** · “I sell adult cotton shopping bags and rechargeable reading lamps. What should I ask each supplier for? You may check just these public details.”
+
+**试问**　“我卖成人棉布购物袋和可充电阅读灯。分别要向供应商核对哪些资料？可以用这几项公开信息初筛。”
+
+Look for a successful `assess_product_intake` call. Keep the bag’s handle and seam checks separate from the lamp’s power ratings. If the user says the lamp is rechargeable, set `intake_answers.powered` to `"yes"` only for the lamp. Explain why any follow-up matters.
+
+查看初筛工具是否成功返回。购物袋重点核对提手和缝线，阅读灯核对供电参数。“可充电”只适用于阅读灯，不能套用到购物袋。需要补充信息时，请解释原因。
+
+In isolated Windows tests, Gemini CLI listed seven tools and its core ran a product check, an article lookup and an alert search. Antigravity was checked for registration only. Automatic tool selection was not tested.
+
+Windows 隔离测试中，Gemini CLI 识别七项工具，内核实调三项。Antigravity 仅验证配置登记。未验证模型自主选择。
+
+### Separate connections · 保留原有配置
+
+Use the following options if you want to keep research and product checks separate.
 
 Use Streamable HTTP. Choose one language for GPSR answers and links. Keep existing research connections unchanged.
 
@@ -218,6 +258,8 @@ Check for both official sources, a separate indoor/outdoor mismatch and model-co
 No default signature or marketing in any answer or report. Answer explicit questions about the provider, services, fees or application steps directly, with verified links as needed where allowed.
 
 ## Included tools
+
+The installed research plugin provides these two tools. The optional combined connection also includes the five product and service tools listed above.
 
 - `search_legal_sources`
 - `search_risk_cases`
