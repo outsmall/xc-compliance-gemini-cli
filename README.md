@@ -74,9 +74,9 @@ gemini mcp add xc-gpsr "https://xiaochucompliance.com/mcp?lang=zh" --scope user 
 gemini mcp list
 ```
 
-**Already using extension 1.0.8?** Keep `xc-compliance (from xc-compliance-eu)`. That is the research connection. Add only `xc-gpsr` if it is missing. If that name already points to a different service, do not overwrite it. In our isolated Gemini CLI 0.71.1 check, both entries showed `Connected` after one addition.
+**Already using the research extension?** Keep `xc-compliance (from xc-compliance-eu)`. That is the research connection. Add only `xc-gpsr` if it is missing. If that name already points to a different service, do not overwrite it. In our isolated Gemini CLI 0.71.1 check, both entries showed `Connected` after one addition.
 
-**已安装 1.0.8 扩展？** 列表里的 `xc-compliance (from xc-compliance-eu)` 就是法规和通报检索，无需重复添加。只在缺少 `xc-gpsr` 时运行上面的添加命令。同名连接已用于其他服务时，请勿覆盖。
+**已经安装研究扩展？** 列表里的 `xc-compliance (from xc-compliance-eu)` 就是法规和通报检索，无需重复添加。只在缺少 `xc-gpsr` 时运行上面的添加命令。同名连接已用于其他服务时，请勿覆盖。
 
 Try “Which documents do I need for EU representation?” or “申请欧代要准备哪些资料？” Check the tool history for a successful `get_document_checklist` call. A connection alone does not confirm a lookup. 连接成功后，还要在工具记录中确认查询成功。
 
@@ -139,23 +139,25 @@ If Git reports a path-length error on Windows, try a shorter temporary directory
 
 ### Install the published release
 
-Run this command in your terminal. Review the source and requested permissions before confirming.
+Use [1.0.10](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.10) to search EU rules and historical safety alerts. For a product precheck without installing anything, [describe your product online](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). No account or file upload is needed for the web form.
+
+For a new installation, review the source and permissions before confirming.
 
 ```sh
-gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli
+gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli --ref v1.0.10
 ```
 
-On Windows with Gemini CLI 0.71.1, this command selected the [1.0.8 release](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.8) without cloning the main branch. To reproduce that version, append `--ref v1.0.8`. If the install succeeds, skip to [Verify Gemini CLI](#verify-gemini-cli).
+Already installed? Check the version first with `gemini extensions list`. Keep your existing research connection. To reproduce [1.0.8](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.8) in a separate environment, use `--ref v1.0.8` instead. After installation, [verify the extension](#verify-gemini-cli).
 
 ### Local installation if the download or Git clone fails
 
 On one Windows installation, Gemini CLI 0.71.1 rejected the Git clone with a `GIT_CONFIG_SYSTEM` error. You can install the same extension from a local folder without changing Git security settings.
 
-1. [Download the verified 1.0.8 source ZIP](https://codeload.github.com/outsmall/xc-compliance-gemini-cli/zip/9e661a925fa14556236afc3ff244d02b220941e2). Extract it and open the folder containing `gemini-extension.json`. Review the files before installing.
+1. [Download the 1.0.10 source ZIP](https://codeload.github.com/outsmall/xc-compliance-gemini-cli/zip/56c2617040963f53a0a8239931204b86b7d5d309). Extract it and open the folder containing `gemini-extension.json`. Review the files before installing.
 2. In PowerShell, run the following command. Replace the example path with that folder's full path. Confirm only if you trust the source.
 
 ```powershell
-gemini extensions install "C:\path\to\xc-compliance-gemini-cli-9e661a925fa14556236afc3ff244d02b220941e2"
+gemini extensions install "C:\path\to\xc-compliance-gemini-cli-56c2617040963f53a0a8239931204b86b7d5d309"
 ```
 
 ### Verify Gemini CLI
@@ -168,7 +170,7 @@ gemini skills list
 gemini mcp list
 ```
 
-Look for `xc-compliance-eu (1.0.8)`, `xc-eu-compliance [Enabled]` and `xc-compliance` marked `Connected`. If the last command says `Disabled`, check the workspace trust message. In our test an untrusted folder returned exit code 0 while suppressing the connection. Do not trust an unfamiliar project just to enable a connector.
+Look for `xc-compliance-eu (1.0.10)`, `xc-eu-compliance [Enabled]` and `xc-compliance` marked `Connected`. If the last command says `Disabled`, check the workspace trust message. In our test an untrusted folder returned exit code 0 while suppressing the connection. Do not trust an unfamiliar project just to enable a connector.
 
 We verified both the release and local installation routes in separate Windows test profiles. Model access still depends on your account. The extension already includes the connector. No separate MCP entry is needed.
 
@@ -229,6 +231,8 @@ Choose your client to open a public GitHub issue draft. Use a public example fro
 选择客户端打开公开反馈草稿。请用本页的公开示例说明问题，例如“工具成功返回了通报编号，但回答没有附官方链接”。看不到工具记录时请写“不确定”。提交前请删除个人信息，勿附原始文件、日志或密钥。
 
 ## Validation
+
+On Windows, a clean Gemini CLI 0.71.1 profile installed v1.0.10 with the pinned command above. All nine installed files matched the release. The Skill was enabled and the research connection reported Connected. This check did not run a model or verify Antigravity Marketplace availability.
 
 Gemini CLI 0.71.1 recorded the installation source as `github-release` and the tag as `v1.0.8`. All nine installed files matched the published archive byte for byte. Fresh CLI processes reported the skill enabled and the MCP server connected. In a separate Windows test, the Gemini CLI 0.71.1 core loaded the installed 1.0.8 server configuration and executed both lookups above. The displayed evidence matched the data prepared for the model. The test invoked the tools directly without a model and did not test automatic tool selection.
 
