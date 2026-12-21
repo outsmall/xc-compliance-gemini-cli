@@ -1,14 +1,22 @@
 # XC Compliance EU for Antigravity and Gemini CLI
 
+**Selling a product in the EU?** [Run a free GPSR precheck](https://xiaochucompliance.com/agent-check?lang=en) to see which safety documents or listing details may be missing. Start with a short public product description. No sign-up or file upload required.
+
+**商品出口欧盟，还缺哪些安全资料？** [免费做一次 GPSR 初筛](https://xiaochucompliance.com/agent-check?lang=zh)。用一两句话说明商品和用途，就能查看可能缺少的资料和上架信息。无需注册或上传文件。
+
+**Using your own AI?** [Connect the separate GPSR service](#connect-a-remote-server) for `assess_product_intake`. Share only public product details you agree to send.
+
+**想让自己的 AI 初筛？** [单独连接 GPSR 服务](#connect-a-remote-server)。请只授权发送公开商品信息。下方的插件和扩展单独安装后仅提供法规与通报检索。
+
 This repository provides an Antigravity plugin and a Gemini CLI extension for the public, read-only XC Compliance MCP service. Both expose two tools for searching EU product-compliance legal excerpts and historical product-safety alerts.
 
 The service provides research references. Its snapshots are not live legal verification, product certification, or legal advice. Review the linked official sources and the product's actual regulatory scope before relying on an answer.
 
 ## EU GPSR checks without installing a plugin
 
-**No installation needed** · [Check a product](https://xiaochucompliance.com/agent-check?lang=en) · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en)
+**More help** · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en)
 
-**无需安装** · [商品初筛](https://xiaochucompliance.com/agent-check?lang=zh) · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
+**更多帮助** · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
 
 **Checking a batch of EU listings?** [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) flags missing fields and questions to review locally, up to 100 listings per batch. [See a separate two-row report](https://github.com/outsmall/gpsr-mcp/blob/v0.3.4/examples/report.json) · [Use the CSV template](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally)
 
