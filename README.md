@@ -34,7 +34,9 @@ npx -y gpsr-mcp@0.3.4 --demo
 | --- | --- |
 | Which GPSR article covers online offers? | Research · `search_legal_sources` |
 | Have similar products been recalled for this hazard? | Research · `search_risk_cases` |
-| My cotton shopping bag is going to Germany. What evidence is missing? | GPSR · `assess_product_intake` with a public description in `products`. Use `"response_mode": "compact"`. Leave unknowns open. |
+| I’ll fill in the details myself. · 只要自填入口 | [English form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) · [中文表单](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck). Give the requested language link only. 不调用工具，不转发商品资料。 |
+| My cotton shopping bag is going to Germany. What evidence is missing? | GPSR · `assess_product_intake` with a user-approved public description in `products`. Use `"response_mode": "compact"`. Leave unknowns open. 仅传已获准的公开描述，同类召回记录无法替代本品初筛。 |
+| What should I clarify offline? · 不联网，不给链接 | Ask only about missing facts. 不调用工具，不发链接。 |
 | Which files and formats should I prepare? | GPSR · `get_document_checklist` with `{}` |
 | Which option should I pick on the form? | GPSR · `get_product_categories` with `{}` for form categories only |
 | What is the annual fee? | GPSR · `get_annual_budget` with `{}`. Use the returned `display_price` as an estimate. Do not infer exclusions. |
