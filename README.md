@@ -6,11 +6,15 @@
 
 The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
 
+**Using Antigravity or Gemini CLI?** [Connect the remote MCP](#one-connection-for-seven-tools) to screen products and look up EU law and Safety Gate alerts in one place. [See a worked SKU evidence-gap report](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) for an example of what to verify before listing.
+
 **免费欧盟产品合规检查 · 霄楚合规**
 
 **选品前先查风险，研发时少走弯路。** 输入商品名称、材质和用途，了解该向供应商索取哪些资料，包装和商品页还缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
 
 官网提供 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 初筛。研究工具可查欧盟法规和历史安全通报。AI 平台可能另行计费。初筛不能替代合规认证。
+
+**在 Antigravity 或 Gemini CLI 里用？** [接入远程 MCP](#one-connection-for-seven-tools)，用一个连接初筛商品、查法规和安全通报。[查看 SKU 证据缺口样例](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md)，了解上架前还需要核实哪些资料。
 
 ---
 
@@ -20,9 +24,9 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 
 **我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。只填可公开的商品名称、材质和用途，就能看到 GPSR 初筛提示和下一步要核实的问题。无需登录或上传文件。
 
-**Using your own AI?** If your client supports remote MCP, [connect the GPSR service](#connect-a-remote-server) and check that `assess_product_intake` appears in the tool list. This service accepts anonymous checks. Share only public product details you agree to send. Your AI provider may charge for model use.
+**Using your own AI?** If your client supports remote MCP, [connect the remote MCP](#one-connection-for-seven-tools) and check that `assess_product_intake` appears in the tool list. This service accepts anonymous checks. Share only public product details you agree to send. Your AI provider may charge for model use.
 
-**想让自己的 AI 初筛？** 如果客户端支持远程 MCP，请[单独连接 GPSR 服务](#connect-a-remote-server)，确认工具列表中有 `assess_product_intake`。该服务支持匿名初筛，请只授权发送公开商品信息。客户端使用模型可能产生费用。单独安装下方插件或扩展仅提供法规与通报检索。
+**想让自己的 AI 初筛？** 如果客户端支持远程 MCP，请[接入远程 MCP](#one-connection-for-seven-tools)，确认工具列表中有 `assess_product_intake`。该服务支持匿名初筛，请只授权发送公开商品信息。客户端使用模型可能产生费用。单独安装下方插件或扩展仅提供法规与通报检索。
 
 This repository provides an Antigravity plugin and a Gemini CLI extension for the public, read-only XC Compliance MCP service. Both expose two tools for searching EU product-compliance legal excerpts and historical product-safety alerts.
 
