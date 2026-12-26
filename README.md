@@ -66,7 +66,7 @@ npx -y gpsr-mcp@0.3.4 --demo
 
 ### One connection for seven tools
 
-**New setup?** Add one remote Streamable HTTP connection to check products, look up EU law and find historical Safety Gate alerts. No Xiaochu plugin or API key is required. Use `https://xiaochucompliance.com/mcp/combined?lang=en` for English. The commands below use Chinese. Change `lang=zh` to `lang=en` for English.
+**New setup?** Add one remote Streamable HTTP connection to check products, look up EU law and find historical Safety Gate alerts. No Xiaochu plugin or API key is required. Use `https://xiaochucompliance.com/mcp/combined?lang=en` for English. Alternatively, verify the [official registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest) for the combined endpoint before adding it. The commands below use Chinese. Change `lang=zh` to `lang=en` for English.
 
 ### Start with a product name · 只输商品名即可开始
 
@@ -80,7 +80,7 @@ Before you source, design or list a product for the EU, check which rules may ap
 - Read `public_prescreen` and present `possible_laws` and `conditional_references` as useful next checks. Check `public_search_status` before referring to related product evidence. Ask a focused question when the answer would change the regulatory assessment.
 - 用 `assess_product_intake` 开始。先返回 `public_prescreen` 里的可能适用法规和条件建议。只有答案会影响法规判断时才补问。查具体条款时，再调用 `search_legal_sources`。
 
-**第一次用？** 用一个地址就能初筛商品、查欧盟法规和历史通报。选择远程 Streamable HTTP 时，中文地址是 `https://xiaochucompliance.com/mcp/combined?lang=zh`。不需要另装霄楚插件或申请密钥。
+**第一次用？** 用一个地址就能初筛商品、查欧盟法规和历史通报。选择远程 Streamable HTTP 时，中文地址是 `https://xiaochucompliance.com/mcp/combined?lang=zh`。不需要另装霄楚插件或申请密钥。也可先在[官方 MCP 目录](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest)核对联合端点。
 
 Run `gemini mcp list` or `agy mcp list` first. If you already have a Xiaochu connection, keep it and use the separate setup below for any missing tools. Do not overwrite a server with the same name. Choose only the command for your client.
 
