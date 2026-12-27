@@ -213,12 +213,12 @@ If Git reports a path-length error on Windows, try a shorter temporary directory
 
 ### Install the published release
 
-Use [1.0.10](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.10) to search EU rules and historical safety alerts. For a product precheck without installing anything, [describe your product online](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). No account or file upload is needed for the web form.
+Use [1.0.11](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.11) to search EU rules and historical safety alerts. For a product precheck without installing anything, [describe your product online](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). No account or file upload is needed for the web form.
 
 For a new installation, review the source and permissions before confirming.
 
 ```sh
-gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli --ref v1.0.10
+gemini extensions install https://github.com/outsmall/xc-compliance-gemini-cli --ref v1.0.11
 ```
 
 Already installed? Check the version first with `gemini extensions list`. Keep your existing research connection. To reproduce [1.0.8](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.8) in a separate environment, use `--ref v1.0.8` instead. After installation, [verify the extension](#verify-gemini-cli).
@@ -227,11 +227,11 @@ Already installed? Check the version first with `gemini extensions list`. Keep y
 
 On one Windows installation, Gemini CLI 0.71.1 rejected the Git clone with a `GIT_CONFIG_SYSTEM` error. You can install the same extension from a local folder without changing Git security settings.
 
-1. [Download the 1.0.10 source ZIP](https://codeload.github.com/outsmall/xc-compliance-gemini-cli/zip/56c2617040963f53a0a8239931204b86b7d5d309). Extract it and open the folder containing `gemini-extension.json`. Review the files before installing.
+1. [Download the 1.0.11 source ZIP](https://codeload.github.com/outsmall/xc-compliance-gemini-cli/zip/9e5aa7d2745110150556250a18990537c879644f). Extract it and open the folder containing `gemini-extension.json`. Review the files before installing.
 2. In PowerShell, run the following command. Replace the example path with that folder's full path. Confirm only if you trust the source.
 
 ```powershell
-gemini extensions install "C:\path\to\xc-compliance-gemini-cli-56c2617040963f53a0a8239931204b86b7d5d309"
+gemini extensions install "C:\path\to\xc-compliance-gemini-cli-9e5aa7d2745110150556250a18990537c879644f"
 ```
 
 ### Verify Gemini CLI
@@ -244,9 +244,9 @@ gemini skills list
 gemini mcp list
 ```
 
-Look for `xc-compliance-eu (1.0.10)`, `xc-eu-compliance [Enabled]` and `xc-compliance` marked `Connected`. If the last command says `Disabled`, check the workspace trust message. In our test an untrusted folder returned exit code 0 while suppressing the connection. Do not trust an unfamiliar project just to enable a connector.
+Look for `xc-compliance-eu (1.0.11)`, `xc-eu-compliance [Enabled]` and `xc-compliance` marked `Connected`. If the last command says `Disabled`, check the workspace trust message. In our test an untrusted folder returned exit code 0 while suppressing the connection. Do not trust an unfamiliar project just to enable a connector.
 
-We verified both the release and local installation routes in separate Windows test profiles. Model access still depends on your account. The extension already includes the connector. No separate MCP entry is needed.
+The 1.0.11 release installation was verified in an isolated Windows profile. The local-folder route was previously verified with 1.0.10. Model access still depends on your account. The extension already includes the connector. No separate MCP entry is needed.
 
 Gemini CLI installation and MCP connection do not by themselves prove that a Google account can run the model. On 9 December 2026, this extension connected on Gemini CLI 0.71.1, but the tested personal Google OAuth session returned an unsupported-client error before a model or tool call. The separately tested Antigravity CLI route above completed authenticated read-only tool calls. Account access may differ; use the Antigravity route if the same Gemini CLI error appears.
 
