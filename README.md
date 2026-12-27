@@ -45,7 +45,7 @@ The service provides research references. Its snapshots are not live legal verif
 Run the sample mug check with Node.js 22+ and npm. The first run downloads the package if needed.
 
 ~~~sh
-npx -y gpsr-mcp@0.3.4 --demo
+npx -y gpsr-mcp@0.3.6 --demo
 ~~~
 
 **Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) each provide two research tools. For a new remote setup, [use one connection for all seven tools](#one-connection-for-seven-tools). If you already have the research extension, add just the GPSR service for product checks. Neither public server requires a service account or API key. Client permissions and model charges may apply.
