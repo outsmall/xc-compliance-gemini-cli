@@ -2,6 +2,10 @@
 
 **免费欧盟产品合规检查 · 霄楚合规**　选品和研发前，先了解 GPSR、CE、RoHS、EMC、LVD、RED 相关问题与资料缺口。[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件，也可[连接七项只读 MCP 工具](https://xiaochucompliance.com/mcp/combined?lang=zh)。初筛不能代替正式合规认证。
 
+For local listing audits, [gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) checks missing GPSR fields across up to 100 anonymous rows. It exposes one local tool. [TensorBlock profile](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad). The remote connection above provides seven different tools.
+
+如需本地批量核对商品上架字段，[gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) 可检查最多 100 行匿名数据的 GPSR 字段缺口，提供一个本地工具。[查看 TensorBlock 目录](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad)。上方远程连接另提供七项工具。
+
 ## Gemini CLI 1.0.11 · Seven tools
 
 Gemini CLI connects to the combined read-only endpoint. Check `gemini mcp list` after installing the extension. Ask “I'm selling a reusable shopping bag in Germany. What should I check before ordering?” and inspect the tool trace for `assess_product_intake`. A connected list does not prove automatic selection. The free web check needs no account or files; your AI provider may charge for model use. Antigravity's separate configuration remains unchanged.
