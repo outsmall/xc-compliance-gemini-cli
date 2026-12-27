@@ -16,7 +16,7 @@ Gemini CLI 1.0.11 连接七项只读工具。安装后用 `gemini mcp list` 核�
 
 **by Xiaochu Compliance**
 
-**Check before you buy stock or commit to a design.** Start with a product name to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing up, uploading files or installing a plugin.
+**Check before you buy stock or commit to a design.** When entering details by hand, give the product name and intended use; add materials if known to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing up, uploading files or installing a plugin.
 
 The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
 
@@ -24,7 +24,7 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 
 **免费欧盟产品合规检查 · 霄楚合规**
 
-**选品前先查风险，研发时少走弯路。** 先输入商品名称即可开始，材质和用途可按已知情况补充。了解该向供应商索取哪些资料，包装和商品页还缺什么。[免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)，无需注册、上传文件或安装插件。
+**选品前先查风险，研发时少走弯路。** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填时，请用可公开的信息填写商品名称和用途，说明它做什么、谁来用、怎么用；知道主要材料也可以补充。无需登录或上传文件。初筛不等于获准销售。
 
 官网提供 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 初筛。研究工具可查欧盟法规和历史安全通报。AI 平台可能另行计费。初筛不能替代合规认证。
 
@@ -34,9 +34,9 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 
 ## XC Compliance EU for Antigravity and Gemini CLI
 
-**Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). Start with a product name to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
+**Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). For manual entry, provide the product name and intended use; add materials if known to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
 
-**我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。先填可公开的商品名称，材质和用途可按已知情况补充，查看 GPSR 初筛提示和下一步要核实的问题。无需登录或上传文件。
+**我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填时，请用可公开的信息填写商品名称和用途，说明它做什么、谁来用、怎么用；知道主要材料也可以补充。无需登录或上传文件。初筛不等于获准销售。
 
 **Using your own AI?** If your client supports remote MCP, [connect the remote MCP](#one-connection-for-seven-tools) and check that `assess_product_intake` appears in the tool list. This service accepts anonymous checks. Share only public product details you agree to send. Your AI provider may charge for model use.
 
