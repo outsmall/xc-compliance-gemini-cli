@@ -1,3 +1,7 @@
+**Free EU Product Compliance Check by Xiaochu Compliance** — Check potential EU product safety requirements before sourcing or designing. Explore GPSR, CE, RoHS, EMC, LVD and RED questions, missing evidence and next steps. [Try the free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing in or uploading files. [Connect seven read-only MCP tools](https://xiaochucompliance.com/mcp/combined?lang=en) in a compatible AI client. A precheck does not certify a product.
+
+**免费欧盟产品合规检查 · 霄楚合规**　选品和研发前，先了解 GPSR、CE、RoHS、EMC、LVD、RED 相关问题与资料缺口。[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件，也可[连接七项只读 MCP 工具](https://xiaochucompliance.com/mcp/combined?lang=zh)。初筛不能代替正式合规认证。
+
 ## Gemini CLI 1.0.11 · Seven tools
 
 Gemini CLI connects to the combined read-only endpoint. Check `gemini mcp list` after installing the extension. Ask “I'm selling a reusable shopping bag in Germany. What should I check before ordering?” and inspect the tool trace for `assess_product_intake`. A connected list does not prove automatic selection. The free web check needs no account or files; your AI provider may charge for model use. Antigravity's separate configuration remains unchanged.
