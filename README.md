@@ -40,9 +40,9 @@ The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use t
 
 **Using your own AI?** If your client supports remote MCP, [connect the remote MCP](#one-connection-for-seven-tools) and check that `assess_product_intake` appears in the tool list. This service accepts anonymous checks. Share only public product details you agree to send. Your AI provider may charge for model use.
 
-**想让自己的 AI 初筛？** 如果客户端支持远程 MCP，请[接入远程 MCP](#one-connection-for-seven-tools)，确认工具列表中有 `assess_product_intake`。该服务支持匿名初筛，请只授权发送公开商品信息。客户端使用模型可能产生费用。单独安装下方插件或扩展仅提供法规与通报检索。
+**想让自己的 AI 初筛？** 如果客户端支持远程 MCP，请[接入远程 MCP](#one-connection-for-seven-tools)，确认工具列表中有 `assess_product_intake`。该服务支持匿名初筛，请只授权发送公开商品信息。客户端使用模型可能产生费用。Gemini CLI 1.0.11 扩展已含七项工具，无需重复添加联合连接。Antigravity 独立插件和旧研究连接只提供法规与通报检索。
 
-This repository provides an Antigravity plugin and a Gemini CLI extension for the public, read-only XC Compliance MCP service. Both expose two tools for searching EU product-compliance legal excerpts and historical product-safety alerts.
+This repository provides an Antigravity plugin and a Gemini CLI extension for the public, read-only XC Compliance MCP service. Gemini CLI extension 1.0.11 exposes seven tools through the combined endpoint. The separate Antigravity plugin and legacy research connection expose two research tools.
 
 The service provides research references. Its snapshots are not live legal verification, product certification, or legal advice. Review the linked official sources and the product's actual regulatory scope before relying on an answer.
 
@@ -62,7 +62,7 @@ Run the sample mug check with Node.js 22+ and npm. The first run downloads the p
 npx -y gpsr-mcp@0.3.6 --demo
 ~~~
 
-**Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) each provide two research tools. For a new remote setup, [use one connection for all seven tools](#one-connection-for-seven-tools). If you already have the research extension, add just the GPSR service for product checks. Neither public server requires a service account or API key. Client permissions and model charges may apply.
+**Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) use separate defaults: Antigravity provides two research tools, while Gemini CLI 1.0.11 already includes all seven. For a new manual setup, [use one connection for all seven tools](#one-connection-for-seven-tools). If you already use Gemini CLI 1.0.11, do not add the combined connection again. If you deliberately keep a research-only connection, add just the GPSR service when you need product checks. Neither public server requires a service account or API key. Client permissions and model charges may apply.
 
 | Customer question | Connection and tool |
 | --- | --- |
@@ -213,7 +213,7 @@ If Git reports a path-length error on Windows, try a shorter temporary directory
 
 ### Install the published release
 
-Use [1.0.11](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.11) to search EU rules and historical safety alerts. For a product precheck without installing anything, [describe your product online](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). No account or file upload is needed for the web form.
+Use [1.0.11](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.11) for the seven-tool connection, including product checks, EU legal sources and historical safety alerts. For a product precheck without installing anything, [describe your product online](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). No account or file upload is needed for the web form.
 
 For a new installation, review the source and permissions before confirming.
 
