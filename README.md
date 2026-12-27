@@ -308,7 +308,7 @@ Choose your client to open a public GitHub issue draft. Use a public example fro
 
 ## Validation
 
-On Windows, a clean Gemini CLI 0.71.1 profile installed v1.0.10 with the pinned command above. All nine installed files matched the release. The Skill was enabled and the research connection reported Connected. This check did not run a model or verify Antigravity Marketplace availability.
+In an earlier Windows test, a clean Gemini CLI 0.71.1 profile installed v1.0.10 using `--ref v1.0.10`. All nine installed files matched the release. The Skill was enabled and the research connection reported Connected. This check did not run a model or verify Antigravity Marketplace availability.
 
 Gemini CLI 0.71.1 recorded the installation source as `github-release` and the tag as `v1.0.8`. All nine installed files matched the published archive byte for byte. Fresh CLI processes reported the skill enabled and the MCP server connected. In a separate Windows test, the Gemini CLI 0.71.1 core loaded the installed 1.0.8 server configuration and executed both lookups above. The displayed evidence matched the data prepared for the model. The test invoked the tools directly without a model and did not test automatic tool selection.
 
