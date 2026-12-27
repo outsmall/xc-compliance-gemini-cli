@@ -1,3 +1,9 @@
+## Gemini CLI 1.0.11 · Seven tools
+
+Gemini CLI connects to the combined read-only endpoint. Check `gemini mcp list` after installing the extension. Ask “I'm selling a reusable shopping bag in Germany. What should I check before ordering?” and inspect the tool trace for `assess_product_intake`. A connected list does not prove automatic selection. The free web check needs no account or files; your AI provider may charge for model use. Antigravity's separate configuration remains unchanged.
+
+Gemini CLI 1.0.11 连接七项只读工具。安装后用 `gemini mcp list` 核对连接，试问“帆布购物袋卖到德国，订货前要查什么？”，在工具记录中核对实际调用。连接成功不等于模型已自主选用。Antigravity 独立配置保持不变。
+
 # Free EU Product Compliance Check
 
 **by Xiaochu Compliance**

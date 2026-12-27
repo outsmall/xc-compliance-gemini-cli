@@ -1,5 +1,7 @@
 # XC Compliance EU
 
+For product prechecks use `assess_product_intake` when available. Use `get_product_categories`, `get_document_checklist`, `get_annual_budget` and `get_service_info` only for the matching question. The combined connection also exposes the two research tools below. Do not submit applications or send private documents.
+
 Use the `xc-compliance` MCP tools to retrieve evidence for EU product-compliance research.
 
 - Use `search_legal_sources` for a focused legal question. Use `search_risk_cases` only when a historical safety example is relevant.
