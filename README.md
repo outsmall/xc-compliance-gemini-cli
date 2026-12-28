@@ -12,6 +12,26 @@ Google ended Gemini CLI model access through consumer Google sign-in on June 18,
 
 Google 已于 2026 年 6 月 18 日停止用个人 Google 账号在 Gemini CLI 中访问相关模型服务。Gemini Code Assist 个人版、Google AI Pro 和 Ultra 用户可查阅 [Google 的账号公告](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en)和 [Antigravity CLI 官方迁移指南](https://antigravity.google/docs/cli/gcli-migration/) 。想立即检查商品，可打开[免登录网页表单](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。
 
+### Antigravity CLI · Connect the remote EU product check
+
+If you use Antigravity CLI, add the existing free EU product check as a remote Streamable HTTP server. See the [official MCP setup guide](https://antigravity.google/docs/mcp/?tab=cli). Merge this server entry into your Antigravity CLI user configuration at `~/.gemini/config/mcp_config.json`. Keep any existing entries.
+
+已迁移到 Antigravity CLI 的用户可在用户配置 `~/.gemini/config/mcp_config.json` 的 `mcpServers` 中加入以下条目，保留已有服务器。英文入口用 `?lang=en`，简中可换为 `?lang=zh`。
+
+```json
+{
+  "mcpServers": {
+    "xiaochu-combined": {
+      "serverUrl": "https://xiaochucompliance.com/mcp/combined?lang=en"
+    }
+  }
+}
+```
+
+Run `agy mcp list` to check that Antigravity CLI reads the entry. In an authorised session, check the tool list for `assess_product_intake`, then try “I’m selling a desk lamp in the EU. What product safety information should I confirm before listing?” Share only public facts you authorise. Antigravity account access and model quota depend on your Google plan.
+
+执行 `agy mcp list` 检查配置是否已读到。进入获准会话，确认工具列表有 `assess_product_intake` 后，可试问“台灯准备在欧盟销售，上架之前该确认哪些安全信息？”仅提供同意分享的公开商品信息。Google 账号和模型额度按所用方案执行。
+
 ## Gemini CLI 1.0.11 · Seven tools
 
 Gemini CLI connects to the combined read-only endpoint. Check `gemini mcp list` after installing the extension. Ask “I'm selling a reusable shopping bag in Germany. What should I check before ordering?” and inspect the tool trace for `assess_product_intake`. A connected list does not prove automatic selection. The free web check needs no account or files; your AI provider may charge for model use. Antigravity's separate configuration remains unchanged.
