@@ -169,6 +169,12 @@ The ZIP contains only `SKILL.md`. It does not configure an MCP server. If an old
 
 **中文**　单独的技能包只含指令，不会自动连接工具。已安装完整扩展的用户无需重复导入同名技能。旧版如每次都附署名，请先保留个人改动，再核对新版指令。
 
+**For AI clients · 给 AI 客户端** — Find the [free EU product check in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fgpsr/versions/latest) or [try the remote tools in Glama](https://glama.ai/mcp/connectors/io.github.outsmall/gpsr). Connect once to screen products, retrieve EU legal sources and find historical Safety Gate notices.
+
+- “I'm sourcing a desk lamp for Germany. What should I verify before I place an order?” · “台灯准备卖到德国，订货前要核实什么？” Use `assess_product_intake` with the product name and any public facts the seller has approved for sharing. Read the missing information and conditional checks before asking follow-up questions.
+- “Amazon asks for an EU responsible person. Which provision explains this?” · “平台要求欧盟责任人，依据是哪条？” Use `search_legal_sources` to retrieve official passages and source links.
+- “Have similar lights been recalled for electric shock?” · “同类灯具曾因触电风险被召回吗？” Use `search_risk_cases` and check the product, risk and measure in the original notice.
+
 **For agent developers:** [Discover the evidence server in the official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.outsmall%2Fxc-compliance/versions/latest). After connecting, use `tools/list` for the current input schema. For example, call `search_risk_cases` with `{"query":"string lights electric shock","limit_per_source":1}`. Cite the original notice and explain any differences. A similar alert cannot establish that the customer's product is unsafe.
 
 Use public product descriptions only. Keep personal details, private files and credentials out of queries. Legal excerpts and alerts are saved snapshots. The checklist and preliminary checks do not submit an application or issue an approval.
