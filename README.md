@@ -211,7 +211,9 @@ We verified add, list and removal in an isolated profile. To check a real sessio
 
 ### Standalone Gemini Skill · 单独下载技能
 
-[Download the research Skill 0.1.10](https://xiaochucompliance.com/assets/downloads/xc-compliance-gemini-skill-v0.1.10.zip) · SHA-256 `58f8fd51ac6f1a4423fc058cfa464157ed2051f6a2ef3b72530332656d5762f9`
+[Download the standalone Gemini research Skill / 下载 Gemini 独立检索技能](https://xiaochucompliance.com/agent-hub/download/gemini-skill.zip)
+
+[Archived 0.1.10 / 0.1.10 存档](https://xiaochucompliance.com/assets/downloads/xc-compliance-gemini-skill-v0.1.10.zip) · SHA-256 `58f8fd51ac6f1a4423fc058cfa464157ed2051f6a2ef3b72530332656d5762f9`
 
 The ZIP contains only `SKILL.md`. It does not configure an MCP server. If an older saved copy always appends a signature, compare its instructions with this version before replacing any custom edits. Version 0.1.10 omits unsolicited signatures and promotions.
 
