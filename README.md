@@ -50,6 +50,10 @@ To remove this connection later / 日后需要移除时：
 agy mcp remove xc-combined
 ```
 
+**If model usage is denied:** Run `agy usage --json` to check quota availability. Account or regional eligibility can still block model use after sign-in and MCP registration. If that happens, use the [free web form](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle) to check the product without logging in.
+
+**如无法使用模型：** 用 `agy usage --json` 检查额度是否可用。账号已登录、MCP 已登记后，仍可能遇到地区或账号资格限制。遇到限制时可直接[在官网免费填写商品](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)，无需登录。
+
 ## Gemini CLI 1.0.11 · Seven tools
 
 Gemini CLI connects to the combined read-only endpoint. Check `gemini mcp list` after installing the extension. Ask “I'm selling a reusable shopping bag in Germany. What should I check before ordering?” and inspect the tool trace for `assess_product_intake`. A connected list does not prove automatic selection. The free web check needs no account or files; your AI provider may charge for model use. Antigravity's separate configuration remains unchanged.
