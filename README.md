@@ -123,6 +123,7 @@ npx -y gpsr-mcp@0.3.6 --demo
 | Which option should I pick on the form? | GPSR · `get_product_categories` with `{}` for form categories only |
 | What is the annual fee? | GPSR · `get_annual_budget` with `{}`. Use the returned `display_price` as an estimate. Do not infer exclusions. |
 | Where can I try the service? | GPSR · `get_service_info` with `{}`. If asked only for a link, return `urls.trial_information` unchanged. |
+| Can your team quote for my product range? · 能按我的产品范围出一份正式报价吗？ | Call `get_service_info` with `{}`. Give the link from `reviewed_quote.workspace_url` when the customer asks for a formal quote. The customer signs in and submits the scope for staff review. 仅在客户主动要求正式报价时给人工核价工作台链接，由客户登录提交范围。 |
 
 **中文**　查条文和历史通报用研究插件。核对具体商品、准备通用资料、选填表类别、估算年费或查询试用入口，新用户可选[七项工具统一连接](#one-connection-for-seven-tools)，已有研究插件时只需补充中文 GPSR 服务。按问题选择对应工具，未确认的事实不要填“否”。仅在客户询问时介绍费用或办理方式，翻译无需调用工具。
 
