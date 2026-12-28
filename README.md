@@ -6,6 +6,12 @@ For local listing audits, [gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mc
 
 如需本地批量核对商品上架字段，[gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) 可检查最多 100 行匿名数据的 GPSR 字段缺口，提供一个本地工具。[查看 TensorBlock 目录](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad)。上方远程连接另提供七项工具。
 
+### Personal Google accounts · 个人 Google 账号
+
+Google ended Gemini CLI model access through consumer Google sign-in on June 18, 2026. If you used Gemini Code Assist for individuals, Google AI Pro or Google AI Ultra, see [Google's account notice](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en) and the [official Antigravity CLI migration guide](https://antigravity.google/docs/cli/gcli-migration/). To start checking a product right away, open the [free web form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck).
+
+Google 已于 2026 年 6 月 18 日停止用个人 Google 账号在 Gemini CLI 中访问相关模型服务。Gemini Code Assist 个人版、Google AI Pro 和 Ultra 用户可查阅 [Google 的账号公告](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en)和 [Antigravity CLI 官方迁移指南](https://antigravity.google/docs/cli/gcli-migration/) 。想立即检查商品，可打开[免登录网页表单](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。
+
 ## Gemini CLI 1.0.11 · Seven tools
 
 Gemini CLI connects to the combined read-only endpoint. Check `gemini mcp list` after installing the extension. Ask “I'm selling a reusable shopping bag in Germany. What should I check before ordering?” and inspect the tool trace for `assess_product_intake`. A connected list does not prove automatic selection. The free web check needs no account or files; your AI provider may charge for model use. Antigravity's separate configuration remains unchanged.
