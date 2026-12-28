@@ -1,16 +1,36 @@
-**GPSR Listing & Label Gap Check · Free EU Product Compliance Check by Xiaochu Compliance** — Check potential EU product safety requirements before sourcing or designing. Explore GPSR, CE, RoHS, EMC, LVD and RED questions, missing evidence and next steps. [Try the free web check](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing in or uploading files. Connect seven read-only tools in [Gemini CLI](#gemini-cli-1011--seven-tools) or [Antigravity CLI](#antigravity-cli--connect-the-remote-eu-product-check). A precheck does not certify a product.
+# Free EU Product Compliance Check
 
-**GPSR 商品页与标签缺项检查｜免费欧盟产品合规检查 · 霄楚合规**　选品和研发前，先了解 GPSR、CE、RoHS、EMC、LVD、RED 相关问题与资料缺口。[免费检查商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)无需登录或上传文件，也可在 [Gemini CLI](#gemini-cli-1011--seven-tools) 或 [Antigravity CLI](#antigravity-cli--connect-the-remote-eu-product-check) 接入七项只读工具。初筛不能代替正式合规认证。
+**by Xiaochu Compliance.** Find out which EU rules may apply to your product, what to ask your supplier, and what your GPSR listing or label may be missing. [中文](#免费欧盟产品合规检查)
 
-For local listing audits, [gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) checks missing GPSR fields across up to 100 anonymous rows. It exposes one local tool. [TensorBlock profile](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad). The remote connection above provides seven different tools.
+| I want to… | Start here |
+| --- | --- |
+| Check one product now | [Open the free web check](https://xiaochucompliance.com/agent-check?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck). No sign-in, upload or plugin. |
+| Ask my AI assistant | Connect seven read-only tools in [Gemini CLI](#gemini-cli-1011--seven-tools) or [Antigravity CLI](#antigravity-cli--connect-the-remote-eu-product-check). |
+| Check a whole product spreadsheet | [Run gpsr-mcp on your own computer](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally). No AI account needed, and the file is not uploaded. |
+| See what an EU responsible person costs | [Current plans and prices](https://xiaochucompliance.com/plans?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing) · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing) |
+| See an example report | [Evidence gaps for one product, worked through](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) |
 
-如需本地批量核对商品上架字段，[gpsr-mcp 0.3.6](https://www.npmjs.com/package/gpsr-mcp/v/0.3.6) 可检查最多 100 行匿名数据的 GPSR 字段缺口，提供一个本地工具。[查看 TensorBlock 目录](https://www.tensorblock.co/mcp/servers/github-outsmall-gpsr-mcp-03cbb2ad)。上方远程连接另提供七项工具。
+The check covers GPSR, CE marking, RoHS, EMC, LVD and RED questions. It is a first look, not a certificate or permission to sell. Your AI provider may charge for model use.
+
+## 免费欧盟产品合规检查
+
+**霄楚合规提供。** 查清商品可能涉及哪些欧盟法规、该向供应商要什么，以及 GPSR 商品页或标签可能缺什么。
+
+| 我想… | 从这里开始 |
+| --- | --- |
+| 马上查一件商品 | [打开免费网页初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)，无需登录、上传文件或安装插件。 |
+| 让我的 AI 来查 | 在 [Gemini CLI](#gemini-cli-1011--seven-tools) 或 [Antigravity CLI](#antigravity-cli--connect-the-remote-eu-product-check) 接入七项只读工具。 |
+| 批量检查整张商品表 | [在自己的电脑上运行 gpsr-mcp](https://github.com/outsmall/gpsr-mcp#check-a-csv-locally)，无需 AI 账号，表格不上传。 |
+| 了解欧代费用 | [当前套餐和价格](https://xiaochucompliance.com/plans?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing) · [需要准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing) |
+| 看一份示例报告 | [单件商品的证据缺口示例（英文）](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) |
+
+初筛涵盖 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 相关问题，不是认证，也不等于获准销售。AI 平台可能就模型用量收费。
 
 ### Personal Google accounts · 个人 Google 账号
 
-Google ended Gemini CLI model access through consumer Google sign-in on June 18, 2026. If you used Gemini Code Assist for individuals, Google AI Pro or Google AI Ultra, see [Google's account notice](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en) and the [official Antigravity CLI migration guide](https://antigravity.google/docs/cli/gcli-migration/). To start checking a product right away, open the [free web form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck).
+Google ended Gemini CLI model access through consumer Google sign-in on June 18, 2026. If you used Gemini Code Assist for individuals, Google AI Pro or Google AI Ultra, see [Google's account notice](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en) and the [official Antigravity CLI migration guide](https://antigravity.google/docs/cli/gcli-migration/). To start checking a product right away, open the [free web form](https://xiaochucompliance.com/agent-check?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck).
 
-Google 已于 2026 年 6 月 18 日停止用个人 Google 账号在 Gemini CLI 中访问相关模型服务。Gemini Code Assist 个人版、Google AI Pro 和 Ultra 用户可查阅 [Google 的账号公告](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en)和 [Antigravity CLI 官方迁移指南](https://antigravity.google/docs/cli/gcli-migration/) 。想立即检查商品，可打开[免登录网页表单](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。
+Google 已于 2026 年 6 月 18 日停止用个人 Google 账号在 Gemini CLI 中访问相关模型服务。Gemini Code Assist 个人版、Google AI Pro 和 Ultra 用户可查阅 [Google 的账号公告](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en)和 [Antigravity CLI 官方迁移指南](https://antigravity.google/docs/cli/gcli-migration/) 。想立即检查商品，可打开[免登录网页表单](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)。
 
 ### Antigravity CLI · Connect the remote EU product check
 
@@ -50,9 +70,9 @@ To remove this connection later / 日后需要移除时：
 agy mcp remove xc-combined
 ```
 
-**If model usage is denied:** Run `agy usage --json` to check quota availability. Account or regional eligibility can still block model use after sign-in and MCP registration. If that happens, use the [free web form](https://xiaochucompliance.com/agent-check?lang=en#ownManualTitle) to check the product without logging in.
+**If model usage is denied:** Run `agy usage --json` to check quota availability. Account or regional eligibility can still block model use after sign-in and MCP registration. If that happens, use the [free web form](https://xiaochucompliance.com/agent-check?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle) to check the product without logging in.
 
-**如无法使用模型：** 用 `agy usage --json` 检查额度是否可用。账号已登录、MCP 已登记后，仍可能遇到地区或账号资格限制。遇到限制时可直接[在官网免费填写商品](https://xiaochucompliance.com/agent-check?lang=zh#ownManualTitle)，无需登录。
+**如无法使用模型：** 用 `agy usage --json` 检查额度是否可用。账号已登录、MCP 已登记后，仍可能遇到地区或账号资格限制。遇到限制时可直接[在官网免费填写商品](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#ownManualTitle)，无需登录。
 
 ## Gemini CLI 1.0.11 · Seven tools
 
@@ -60,31 +80,7 @@ Gemini CLI connects to the combined read-only endpoint. Check `gemini mcp list` 
 
 Gemini CLI 1.0.11 连接七项只读工具。安装后用 `gemini mcp list` 核对连接，试问“帆布购物袋卖到德国，订货前要查什么？”，在工具记录中核对实际调用。连接成功不等于模型已自主选用。Antigravity 独立配置保持不变。
 
-# Free EU Product Compliance Check
-
-**by Xiaochu Compliance**
-
-**Check before you buy stock or commit to a design.** When entering details by hand, give the product name and intended use; add materials if known to see which safety questions to ask your supplier, what evidence to request and what to check on packaging and online listings. [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) without signing up, uploading files or installing a plugin.
-
-The online form helps screen for GPSR, CE marking, RoHS, EMC, LVD and RED. Use the research tools for EU rules and historical Safety Gate alerts. Your AI provider may charge for usage. A preliminary check cannot certify compliance.
-
-**Using Antigravity or Gemini CLI?** [Connect the remote MCP](#one-connection-for-seven-tools) to screen products and look up EU law and Safety Gate alerts in one place. [See a worked SKU evidence-gap report](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md) for an example of what to verify before listing.
-
-**免费欧盟产品合规检查 · 霄楚合规**
-
-**选品前先查风险，研发时少走弯路。** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填时，请用可公开的信息填写商品名称和用途，说明它做什么、谁来用、怎么用；知道主要材料也可以补充。无需登录或上传文件。初筛不等于获准销售。
-
-官网提供 GPSR、CE 标志适用性、RoHS、EMC、LVD 和 RED 初筛。研究工具可查欧盟法规和历史安全通报。AI 平台可能另行计费。初筛不能替代合规认证。
-
-**在 Antigravity 或 Gemini CLI 里用？** [接入远程 MCP](#one-connection-for-seven-tools)，用一个连接初筛商品、查法规和安全通报。[查看 SKU 证据缺口样例](https://github.com/outsmall/gpsr-mcp/blob/main/examples/sku-evidence-gap-report.md)，了解上架前还需要核实哪些资料。
-
----
-
 ## XC Compliance EU for Antigravity and Gemini CLI
-
-**Can I sell my product in the EU?** [Check your product for free](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). For manual entry, provide the product name and intended use; add materials if known to see what to verify next for GPSR. Use only public details. No sign-in or file upload required.
-
-**我的产品能在欧盟销售吗？** [免费检查我的商品](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck)。手填时，请用可公开的信息填写商品名称和用途，说明它做什么、谁来用、怎么用；知道主要材料也可以补充。无需登录或上传文件。初筛不等于获准销售。
 
 **Using your own AI?** If your client supports remote MCP, [connect the remote MCP](#one-connection-for-seven-tools) and check that `assess_product_intake` appears in the tool list. This service accepts anonymous checks. Share only public product details you agree to send. Your AI provider may charge for model use.
 
@@ -96,27 +92,13 @@ The service provides research references. Its snapshots are not live legal verif
 
 ## EU GPSR checks without installing a plugin
 
-**More help** · [Documents to prepare](https://xiaochucompliance.com/guides/documents?lang=en) · [EU representative fees](https://xiaochucompliance.com/plans?lang=en)
-
-**更多帮助** · [准备哪些资料](https://xiaochucompliance.com/guides/documents?lang=zh) · [欧代费用](https://xiaochucompliance.com/plans?lang=zh)
-
-**Checking a batch of EU listings?** [gpsr-mcp on npm](https://www.npmjs.com/package/gpsr-mcp) flags missing fields and questions to review locally, up to 100 listings per batch. [See a separate two-row report](https://github.com/outsmall/gpsr-mcp/blob/v0.3.4/examples/report.json) · [Use the CSV template](https://github.com/outsmall/gpsr-mcp/blob/main/README.md#check-a-csv-locally)
-
-**批量上架前，哪些商品还缺资料？** 用 [gpsr-mcp](https://www.npmjs.com/package/gpsr-mcp) 在本地检查，每批最多 100 条，商品表无需上传。先用虚构的陶瓷杯试查，再按模板整理自己的数据。
-
-Run the sample mug check with Node.js 22+ and npm. The first run downloads the package if needed.
-
-~~~sh
-npx -y gpsr-mcp@0.3.6 --demo
-~~~
-
 **Choose the right connection.** The [Antigravity plugin](#antigravity-plugin-verified-client-route) and [Gemini CLI extension](#gemini-cli-extension-account-dependent) use separate defaults: Antigravity provides two research tools, while Gemini CLI 1.0.11 already includes all seven. For a new manual setup, [use one connection for all seven tools](#one-connection-for-seven-tools). If you already use Gemini CLI 1.0.11, do not add the combined connection again. If you deliberately keep a research-only connection, add just the GPSR service when you need product checks. Neither public server requires a service account or API key. Client permissions and model charges may apply.
 
 | Customer question | Connection and tool |
 | --- | --- |
 | Which GPSR article covers online offers? | Research · `search_legal_sources` |
 | Have similar products been recalled for this hazard? | Research · `search_risk_cases` |
-| I’ll fill in the details myself. · 只要自填入口 | [English form](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck) · [中文表单](https://xiaochucompliance.com/agent-check?lang=zh#own-product-precheck). Give the requested language link only. 不调用工具，不转发商品资料。 |
+| I’ll fill in the details myself. · 只要自填入口 | [English form](https://xiaochucompliance.com/agent-check?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck) · [中文表单](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck). Give the requested language link only. 不调用工具，不转发商品资料。 |
 | My cotton shopping bag is going to Germany. What evidence is missing? | GPSR · `assess_product_intake` with a user-approved public description in `products`. Use `"response_mode": "compact"`. Leave unknowns open. 仅传已获准的公开描述，同类召回记录无法替代本品初筛。 |
 | What should I clarify offline? · 不联网，不给链接 | Ask only about missing facts. 不调用工具，不发链接。 |
 | Which files and formats should I prepare? | GPSR · `get_document_checklist` with `{}` |
@@ -270,7 +252,7 @@ If Git reports a path-length error on Windows, try a shorter temporary directory
 
 ### Install the published release
 
-Use [1.0.11](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.11) for the seven-tool connection, including product checks, EU legal sources and historical safety alerts. For a product precheck without installing anything, [describe your product online](https://xiaochucompliance.com/agent-check?lang=en#own-product-precheck). No account or file upload is needed for the web form.
+Use [1.0.11](https://github.com/outsmall/xc-compliance-gemini-cli/releases/tag/v1.0.11) for the seven-tool connection, including product checks, EU legal sources and historical safety alerts. For a product precheck without installing anything, [describe your product online](https://xiaochucompliance.com/agent-check?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck). No account or file upload is needed for the web form.
 
 For a new installation, review the source and permissions before confirming.
 
@@ -334,11 +316,11 @@ Check for both official sources, a separate indoor/outdoor mismatch and model-co
 
 ## Provider information
 
-**Do I pay again for each colour, size or shop?** Xiaochu counts a product family once for the same business across marketplaces. Variations in colour, size, model or barcode within that family do not add a fee. Each variant still needs its own identifier when you apply. The [standard plan](https://xiaochucompliance.com/plans?lang=en) covers up to 100 confirmed, eligible low-risk product families per contracting business. Families beyond 100 or with unclear risk or grouping require a separate quote. The five-year option averages about US$0.22 per day.
+**Do I pay again for each colour, size or shop?** Xiaochu counts a product family once for the same business across marketplaces. Variations in colour, size, model or barcode within that family do not add a fee. Each variant still needs its own identifier when you apply. The [standard plan](https://xiaochucompliance.com/plans?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing) covers up to 100 confirmed, eligible low-risk product families per contracting business. Families beyond 100 or with unclear risk or grouping require a separate quote. The five-year option averages about US$0.22 per day.
 
 **Can I try it first?** The [free 30-day trial](https://xiaochucompliance.com/plans?lang=en&selected=intro) includes basic analysis with no product family limit, extra family fees, automatic renewal or automatic charges. It excludes CE document issuance. Starting a trial does not appoint an EU representative. An appointment requires a separate review and acceptance.
 
-**同款商品有多个颜色、尺码，开了多家网店，要重复收费吗？** 同一经营主体的同一产品系列跨平台只计一次。系列内的颜色、尺码、型号和条码不同，不另收费。申请时仍需逐个登记商品或变体的唯一编号。[标准套餐](https://xiaochucompliance.com/plans?lang=zh)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列。超出 100 个系列或风险、归类待确认的部分另行人工报价。五年方案平均每天约 0.22 美元。
+**同款商品有多个颜色、尺码，开了多家网店，要重复收费吗？** 同一经营主体的同一产品系列跨平台只计一次。系列内的颜色、尺码、型号和条码不同，不另收费。申请时仍需逐个登记商品或变体的唯一编号。[标准套餐](https://xiaochucompliance.com/plans?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列。超出 100 个系列或风险、归类待确认的部分另行人工报价。五年方案平均每天约 0.22 美元。
 
 **可以先试用吗？** [免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)，提供基础分析，不限产品系列数，不收增项费，不自动续费或扣款，不含 CE 相关文件出具。开始体验不会自动取得欧代授权，正式委任需另行审核并由双方确认。
 
