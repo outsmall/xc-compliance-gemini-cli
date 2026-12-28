@@ -32,6 +32,24 @@ Run `agy mcp list` to check that Antigravity CLI reads the entry. In an authoris
 
 执行 `agy mcp list` 检查配置是否已读到。进入获准会话后，打开 `/mcp` 查看连接状态，并在已启用的工具中确认有 `assess_product_intake`，再试问“台灯准备在欧盟销售，上架之前该确认哪些安全信息？”仅提供同意分享的公开商品信息。Google 账号和模型额度按所用方案执行。
 
+**Terminal setup without editing JSON.** In a profile that does not already contain this connection, run one of the following commands. Antigravity CLI 1.6.4 saved both variants in isolated profiles. The terminal list can show an enabled entry before a session has loaded its tools.
+
+命令行可选中英任一地址。如已配置同一连接，直接复用。终端显示已启用后，仍需在会话中用 `/mcp` 确认工具。
+
+```sh
+# English
+agy mcp add --type http xc-combined "https://xiaochucompliance.com/mcp/combined?lang=en"
+# 简体中文（与英文二选一）
+# agy mcp add --type http xc-combined "https://xiaochucompliance.com/mcp/combined?lang=zh"
+agy mcp list
+```
+
+To remove this connection later / 日后需要移除时：
+
+```sh
+agy mcp remove xc-combined
+```
+
 ## Gemini CLI 1.0.11 · Seven tools
 
 Gemini CLI connects to the combined read-only endpoint. Check `gemini mcp list` after installing the extension. Ask “I'm selling a reusable shopping bag in Germany. What should I check before ordering?” and inspect the tool trace for `assess_product_intake`. A connected list does not prove automatic selection. The free web check needs no account or files; your AI provider may charge for model use. Antigravity's separate configuration remains unchanged.
