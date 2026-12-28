@@ -28,9 +28,9 @@ If you use Antigravity CLI, add the existing free EU product check as a remote S
 }
 ```
 
-Run `agy mcp list` to check that Antigravity CLI reads the entry. In an authorised session, check the tool list for `assess_product_intake`, then try “I’m selling a desk lamp in the EU. What product safety information should I confirm before listing?” Share only public facts you authorise. Antigravity account access and model quota depend on your Google plan.
+Run `agy mcp list` to check that Antigravity CLI reads the entry. In an authorised session, open `/mcp` to check the connection and look for `assess_product_intake` among the enabled tools, then try “I’m selling a desk lamp in the EU. What product safety information should I confirm before listing?” Share only public facts you authorise. Antigravity account access and model quota depend on your Google plan.
 
-执行 `agy mcp list` 检查配置是否已读到。进入获准会话，确认工具列表有 `assess_product_intake` 后，可试问“台灯准备在欧盟销售，上架之前该确认哪些安全信息？”仅提供同意分享的公开商品信息。Google 账号和模型额度按所用方案执行。
+执行 `agy mcp list` 检查配置是否已读到。进入获准会话后，打开 `/mcp` 查看连接状态，并在已启用的工具中确认有 `assess_product_intake`，再试问“台灯准备在欧盟销售，上架之前该确认哪些安全信息？”仅提供同意分享的公开商品信息。Google 账号和模型额度按所用方案执行。
 
 ## Gemini CLI 1.0.11 · Seven tools
 
