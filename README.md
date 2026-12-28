@@ -122,10 +122,10 @@ npx -y gpsr-mcp@0.3.6 --demo
 | Which files and formats should I prepare? | GPSR · `get_document_checklist` with `{}` |
 | Which option should I pick on the form? | GPSR · `get_product_categories` with `{}` for form categories only |
 | What is the annual fee? | GPSR · `get_annual_budget` with `{}`. Use the returned `display_price` as an estimate. Do not infer exclusions. |
-| Where can I try the service? | GPSR · `get_service_info` with `{}`. If asked only for a link, return `urls.trial_information` unchanged. |
+| Where do I start free preparation? | GPSR · `get_service_info` with `{}`. If asked only for a link, return `urls.trial_information` unchanged. |
 | Can your team quote for my product range? · 能按我的产品范围出一份正式报价吗？ | Call `get_service_info` with `{}`. Give the link from `reviewed_quote.workspace_url` when the customer asks for a formal quote. The customer signs in and submits the scope for staff review. 仅在客户主动要求正式报价时给人工核价工作台链接，由客户登录提交范围。 |
 
-**中文**　查条文和历史通报用研究插件。核对具体商品、准备通用资料、选填表类别、估算年费或查询试用入口，新用户可选[七项工具统一连接](#one-connection-for-seven-tools)，已有研究插件时只需补充中文 GPSR 服务。按问题选择对应工具，未确认的事实不要填“否”。仅在客户询问时介绍费用或办理方式，翻译无需调用工具。
+**中文**　查条文和历史通报用研究插件。核对具体商品、准备通用资料、选填表类别、估算年费或查询免费准备入口，新用户可选[七项工具统一连接](#one-connection-for-seven-tools)，已有研究插件时只需补充中文 GPSR 服务。按问题选择对应工具，未确认的事实不要填“否”。仅在客户询问时介绍费用或办理方式，翻译无需调用工具。
 
 ### One connection for seven tools
 
@@ -336,11 +336,15 @@ Check for both official sources, a separate indoor/outdoor mismatch and model-co
 
 **Do I pay again for each colour, size or shop?** Xiaochu counts a product family once for the same business across marketplaces. Variations in colour, size, model or barcode within that family do not add a fee. Each variant still needs its own identifier when you apply. The [standard plan](https://xiaochucompliance.com/plans?lang=en) covers up to 100 confirmed, eligible low-risk product families per contracting business. Families beyond 100 or with unclear risk or grouping require a separate quote. The five-year option averages about US$0.22 per day.
 
-**Can I try it first?** The [free 30-day trial](https://xiaochucompliance.com/plans?lang=en&selected=intro) includes basic analysis with no product family limit, extra family fees, automatic renewal or automatic charges. It excludes CE document issuance. Starting a trial does not appoint an EU representative. An appointment requires a separate review and acceptance.
+**Can I prepare for free first?** Yes, with [30-day free compliance preparation](https://xiaochucompliance.com/plans?lang=en&selected=intro). Organise up to 100 product families, find missing documents, get a document pre-review and preview your label and listing information. No payment is taken, and it does not renew. Free preparation does not include EU representation, so do not use our details on labels, packaging or listings during it. EU representation requires a separate review, signed agreement and payment. Starting free preparation does not appoint an EU representative.
+
+**Not currently accepted for standard EU representation:** children's products, electrical or battery-powered products, food-contact products, cosmetics and personal protective equipment. The [free precheck](https://xiaochucompliance.com/agent-check?lang=en) stays open to all products. Cosmetics and medical devices need a separate assessment.
 
 **同款商品有多个颜色、尺码，开了多家网店，要重复收费吗？** 同一经营主体的同一产品系列跨平台只计一次。系列内的颜色、尺码、型号和条码不同，不另收费。申请时仍需逐个登记商品或变体的唯一编号。[标准套餐](https://xiaochucompliance.com/plans?lang=zh)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列。超出 100 个系列或风险、归类待确认的部分另行人工报价。五年方案平均每天约 0.22 美元。
 
-**可以先试用吗？** [免费体验 30 天](https://xiaochucompliance.com/plans?lang=zh&selected=intro)，提供基础分析，不限产品系列数，不收增项费，不自动续费或扣款，不含 CE 相关文件出具。开始体验不会自动取得欧代授权，正式委任需另行审核并由双方确认。
+**可以先免费准备吗？** [30 天免费合规准备](https://xiaochucompliance.com/plans?lang=zh&selected=intro)：可整理最多 100 个产品系列、查看资料缺项、完成资料预审，并预览标签和上架资料。不收款，不续期。免费准备不包含欧代授权，期间请勿将欧代信息用于标签、包装或平台。正式欧代委任须另行审核、签约并付款。开始免费准备不会自动取得欧代授权。
+
+**标准欧代暂不承接：** 儿童用品、带电或含电池产品、食品接触产品、化妆品和防护用品。[免费初筛](https://xiaochucompliance.com/agent-check?lang=zh)仍对所有产品开放。化妆品和医疗器械须走独立评估。
 
 No default signature or marketing in any answer or report. Answer explicit questions about the provider, services, fees or application steps directly, with verified links as needed where allowed.
 
