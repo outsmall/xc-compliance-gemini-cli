@@ -1,7 +1,7 @@
 {
   "name": "xc-compliance-eu",
   "version": "1.0.11",
-  "description": "Free EU Product Compliance Check by Xiaochu Compliance. Screen products, check EU legal sources and historical safety alerts, and estimate representative service fees. The web check needs no sign-up or file upload.",
+  "description": "Free EU Product Compliance Check by Xiaochu Compliance. Check GPSR product safety, listing and label gaps, possible EU rules and historical safety alerts. The web precheck needs no login or file upload.",
   "mcpServers": {
     "xc-compliance": {
       "description": "Seven read-only tools for product intake, categories, EU law, historical alerts, document checklists, annual estimates and service information.",
