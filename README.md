@@ -320,13 +320,13 @@ Check for both official sources, a separate indoor/outdoor mismatch and model-co
 
 **Can I prepare for free first?** Yes, with [30-day free compliance preparation](https://xiaochucompliance.com/plans?lang=en&selected=intro). Organise up to 100 product families, find missing documents, get a document pre-review and preview your label and listing information. No payment is taken, and it does not renew. Free preparation does not include EU representation, so do not use our details on labels, packaging or listings during it. EU representation requires a separate review, signed agreement and payment. Starting free preparation does not appoint an EU representative.
 
-**Not currently accepted for standard EU representation:** children's products, electrical or battery-powered products, food-contact products, cosmetics and personal protective equipment. The [free precheck](https://xiaochucompliance.com/agent-check?lang=en) stays open to all products. Cosmetics and medical devices need a separate assessment.
+**Can you represent children's products, electrical or battery-powered products, food-contact products, cosmetics or personal protective equipment?** You can apply. These go to manual review, and we confirm whether we can take them on and the price. Start with the [free precheck](https://xiaochucompliance.com/agent-check?lang=en&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck), which is open to all products. Cosmetics and medical devices are assessed and quoted separately.
 
 **同款商品有多个颜色、尺码，开了多家网店，要重复收费吗？** 同一经营主体的同一产品系列跨平台只计一次。系列内的颜色、尺码、型号和条码不同，不另收费。申请时仍需逐个登记商品或变体的唯一编号。[标准套餐](https://xiaochucompliance.com/plans?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing)为同一签约主体包含最多 100 个经确认符合条件的普通低风险产品系列。超出 100 个系列或风险、归类待确认的部分另行人工报价。五年方案平均每天约 0.22 美元。
 
 **可以先免费准备吗？** [30 天免费合规准备](https://xiaochucompliance.com/plans?lang=zh&selected=intro)：可整理最多 100 个产品系列、查看资料缺项、完成资料预审，并预览标签和上架资料。不收款，不续期。免费准备不包含欧代授权，期间请勿将欧代信息用于标签、包装或平台。正式欧代委任须另行审核、签约并付款。开始免费准备不会自动取得欧代授权。
 
-**标准欧代暂不承接：** 儿童用品、带电或含电池产品、食品接触产品、化妆品和防护用品。[免费初筛](https://xiaochucompliance.com/agent-check?lang=zh)仍对所有产品开放。化妆品和医疗器械须走独立评估。
+**儿童用品、带电或含电池产品、食品接触产品、化妆品和防护用品能办欧代吗？** 可以提交，由人工评估后确认能否办理和费用。可先用[免费初筛](https://xiaochucompliance.com/agent-check?lang=zh&utm_source=gemini-cli&utm_medium=readme&utm_campaign=gpsr_listing#own-product-precheck)查看要点，所有产品都能查。化妆品和医疗器械另行评估和报价。
 
 No default signature or marketing in any answer or report. Answer explicit questions about the provider, services, fees or application steps directly, with verified links as needed where allowed.
 
